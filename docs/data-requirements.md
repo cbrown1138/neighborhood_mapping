@@ -2,31 +2,61 @@
 
 What data this project needs, where each piece can come from, and what shape it must be in for the web map described in [web-map-plan.md](web-map-plan.md).
 
+The study area is the **Lower Westheimer corridor: Westheimer Road from Shepherd Drive to Bagby Street, and Elgin Street from Bagby Street to Main Street**, as defined by the City of Houston's Lower Westheimer Corridor Study (see [section 1](#1-study-area)). Limiting the project to one street means far fewer parcels, so every parcel can be checked by hand.
+
 > **Verify before relying on it.** Data sources, file names and how far back history goes change over time. Items marked **(verify)** are leads to confirm with the provider, not confirmed facts.
 
 ## Summary
 
 | # | Data need | Primary source | Needed for |
 | --- | --- | --- | --- |
-| 1 | Study area boundary | City of Houston or Census GIS | Clipping data and drawing the outline |
+| 1 | Study area: Westheimer Road (Shepherd to Bagby) and Elgin Street (Bagby to Main) centerlines, split into the city study's four segments | City of Houston street data or OpenStreetMap; Lower Westheimer Corridor Study | Choosing which parcels are in the study and grouping them by segment |
 | 2 | Parcel polygons | HCAD GIS parcels | The map's shapes |
 | 3 | Parcel attributes (address, land use, buildings) | HCAD appraisal data | Neutral residential parcels and some negative uses |
 | 4 | Establishments (what business occupies each parcel) | Data Axle, state license data, OpenStreetMap | Positive and negative rankings |
 | 5 | Public amenities (parks, libraries, schools) | City, county and state GIS | Positive rankings |
 | 6 | Classification crosswalk | Built by this project | Turning categories into rankings |
 | 7 | Yearly snapshots of all the above | Same sources, by year | Year-over-year change |
+| 8 | Lower Westheimer Corridor Study documents | City of Houston | A 2017 reference point, survey context and cross-checks |
 
-## 1. Study Area Boundary
+## 1. Study Area
 
-A single polygon for the Montrose study area.
+### Definition
 
-- **Open issue:** the README calls it the "Montrose Community Tabulation Area", but that isn't a standard Houston boundary. Pick one and document it:
-  - City of Houston **Super Neighborhood** boundaries (Montrose falls in Neartown–Montrose) **(verify)**
-  - The **Montrose Management District** boundary
-  - **TIRZ 27** (the Montrose tax increment zone), used in the [H-GAC Montrose Livable Centers Plan](https://www.h-gac.com/getmedia/6e67a8e3-e215-4aca-ac9b-2451a3ea70df/Montrose-LC-Final-Plan)
-  - A set of **Census tracts**, which makes it easy to add demographic data later
-- **Format:** GeoJSON or shapefile, reprojected to WGS 84 (EPSG:4326) for the web.
-- **Rule:** use the same boundary for every year, so changes come from the neighborhood and not from a moving boundary.
+The study area follows the City of Houston's [Lower Westheimer Corridor Study](https://www.houstontx.gov/planning/transportation/cmp/lowerwestheimer/project) (2016–2017): **Westheimer Road from Shepherd Drive to Bagby Street, and Elgin Street from Bagby Street to Main Street**, in four segments.
+
+| Segment | From | To |
+| --- | --- | --- |
+| 1 | Shepherd Drive | Dunlavy Street |
+| 2 | Dunlavy Street | Montrose Boulevard |
+| 3 | Montrose Boulevard | Bagby Street |
+| 4 | Bagby Street (Elgin Street) | Main Street |
+
+Segments 1–3 are on Westheimer Road in Montrose. Segment 4 is on Elgin Street in Midtown.
+
+### Corridor centerline
+
+- **Source:** lines for Westheimer Road and Elgin Street from City of Houston or Harris County street data, or from OpenStreetMap.
+- **Clip them** to the stretch from the Shepherd Drive intersection to the Main Street intersection, joining Westheimer and Elgin at Bagby Street.
+- **Split it** at Dunlavy Street, Montrose Boulevard and Bagby Street, giving one line per segment.
+- **Check it** against the city study's [study area map](https://www.houstontx.gov/sites/default/files/migrated/planning/transportation/CMP/LowerWestheimer/study_area.jpg) and roll plot.
+
+### Which parcels count
+
+A parcel is in the study area if it either:
+
+- touches the right-of-way of Westheimer Road (Shepherd to Bagby) or Elgin Street (Bagby to Main). In practice, that means it lies within a small distance of the centerline, such as 25 m, and is then reviewed by hand.
+- has a situs (property) address in HCAD on Westheimer Road or Elgin Street in those ranges.
+
+Two kinds of parcel need extra handling:
+
+- **Corner parcels** that face the corridor but are addressed on a cross street are included by the first rule. That includes corners at Shepherd and Main themselves.
+- **Parcels set back from the street,** such as behind a front parking lot, need a manual check. Record each manual decision in the crosswalk notes.
+
+### Output
+
+- A list of HCAD account numbers in the corridor, each tagged with its segment (1 to 4). Every later step filters on this list.
+- `westheimer-corridor.geojson`: the corridor outline, with the four segments as separate features.
 
 ## 2. Parcel Polygons
 
@@ -40,7 +70,7 @@ The outline of every parcel in the study area. These are the shapes drawn on the
 - **Known issues to handle:**
   - Parcels that were split or merged between years
   - Condo buildings, where many accounts share one footprint
-  - Parcels that are partly inside the boundary (decide whether to include them, clip them, or use their center point)
+  - Corner parcels at segment breaks (Dunlavy, Montrose, Bagby): assign each to one segment by where its corridor frontage is
 
 ## 3. Parcel Attributes (HCAD Appraisal Data)
 
@@ -140,12 +170,27 @@ Year-over-year change needs every dataset above **for each year studied**.
 - **Keep stable IDs:** HCAD account numbers for parcels, and a project ID for each establishment that stays the same across years.
 - **Record every change:** opened, closed, or changed ranking, so the map can show change later.
 
+## 8. Lower Westheimer Corridor Study Documents
+
+The City of Houston's 2016–2017 study is a source in its own right. All files are under `https://www.houstontx.gov/sites/default/files/migrated/planning/transportation/CMP/LowerWestheimer/`.
+
+| Document | File | Use in this project |
+| --- | --- | --- |
+| Existing land use and transportation analysis (April 2017) | `docs_pdfs/analysis_4202017.pdf` | A 2017 snapshot of land use along the corridor to check this project's rankings against. Over 10 MB, so download it directly |
+| Study area map | `study_area.jpg` | Confirming the corridor limits |
+| Corridor roll plots | `docs_pdfs/rollplot.pdf`, `docs_pdfs/Full_corridor_roll_plot.pdf` | Parcel-by-parcel view of the street to check the corridor parcel list |
+| Project objective, principles and strategies | `Objective_Principles.pdf` | The city's "main street" definition, quoted in the README and the map's About panel |
+| Public input and survey results (August 2016) | `Lower_Westheimer_Study_rptSummary.pdf` | Context on how people use the street (more than 440 survey responses; 80% dine there frequently, 62% shop there frequently) |
+| Meeting notes and presentations | Several files | Background on community priorities |
+
+Check these documents' terms of use before reproducing their maps or figures on the public web map.
+
 ## Output Data
 
 The processed output for the web map (format details in [web-map-plan.md](web-map-plan.md)):
 
-- `properties.geojson`: one parcel polygon per feature with `id`, `name`, `address`, `category`, `ranking` and `year`
-- `montrose-boundary.geojson`: the study area outline
+- `properties.geojson`: one parcel polygon per feature with `id`, `name`, `address`, `category`, `ranking`, `segment` and `year`
+- `westheimer-corridor.geojson`: the corridor outline, one feature per segment
 
 ## Storage and Version Control
 
@@ -164,14 +209,16 @@ data/
 
 ## Quality Checks
 
-- Every parcel in the boundary has exactly one ranking.
+- Every corridor parcel has exactly one ranking.
 - Every establishment is matched to a parcel, and unmatched records are listed for review.
-- A random sample of rankings (for example 50 parcels) is checked against Google Street View or a site visit.
+- The corridor list is checked by walking or "driving" Westheimer in Google Street View, so no parcel is missed or wrongly included.
+- Because the corridor is small, every parcel's ranking is checked against Street View (with its imagery date noted) or a site visit, not just a sample.
 - Counts per ranking are reasonable from year to year, and big jumps are explained (for example, a data source change).
 
 ## Open Questions
 
-- [ ] Which boundary defines the study area?
+- [x] Which boundary defines the study area? **The full Lower Westheimer Corridor Study area: Westheimer Road from Shepherd Drive to Bagby Street, and Elgin Street from Bagby Street to Main Street.**
+- [ ] Is the corridor rule (touching the right-of-way or a Westheimer address) right, or should it reach one parcel deeper?
 - [ ] How far back do HCAD appraisal data and parcel shapes go?
 - [ ] Which Data Axle years can the project get, and does the license allow a public map?
 - [ ] How is a single ranking chosen for a parcel with more than one establishment?
