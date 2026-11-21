@@ -2,10 +2,13 @@
 
 export const BASEMAP_STYLE = 'https://tiles.openfreemap.org/styles/positron'
 
-// Houston, centered near Montrose.
+// Lower Westheimer corridor (Shepherd Dr to Main St).
 export const INITIAL_VIEW = {
-  center: [-95.3905, 29.7445],
-  zoom: 11,
+  bounds: [
+    [-95.4115, 29.7355],
+    [-95.3755, 29.7495],
+  ],
+  padding: 40,
 }
 
 // Ranking colors (color-blind-safe pair, see docs/web-map-plan.md).
@@ -15,8 +18,22 @@ export const RANKINGS = [
   { key: 'negative', label: 'Negative', color: '#e66101' },
 ]
 
-// Data files (place them in web/public/data/ later).
-export const DATA_URLS = {
-  properties: '/data/properties.geojson',
-  boundary: '/data/montrose-boundary.geojson',
+// Parcels that have no ranking yet.
+export const UNRANKED_COLOR = '#c9cfd6'
+export const CORRIDOR_COLOR = '#3b3f46'
+
+export const SEGMENTS = {
+  1: 'Shepherd Dr to Dunlavy St',
+  2: 'Dunlavy St to Montrose Blvd',
+  3: 'Montrose Blvd to Bagby St',
+  4: 'Bagby St to Main St (Elgin St)',
 }
+
+export const YEARS = [2024]
+
+// Built by scripts/build_corridor_parcels.py and copied into web/public/data/.
+export const dataUrls = (year) => ({
+  parcels: `/data/westheimer-parcels-${year}.geojson`,
+  blocks: '/data/westheimer-blocks.geojson',
+  corridor: '/data/westheimer-corridor.geojson',
+})

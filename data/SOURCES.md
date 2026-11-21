@@ -23,6 +23,8 @@ Items marked **(verify)** are inferred from file dates and contents, not from th
 | --- | --- | --- | --- | --- | --- | --- |
 | HCAD parcel shapefile | 2024 | https://hcad.org/pdata/pdata-gis-downloads.html **(verify)** | `raw/hcad/hcad_parcels_2024/` | Nov 21, 2026 | `Parcels.shp`; 1,505,528 polygons; EPSG:2278; file dated Oct 9, 2024 | HCAD public data |
 | HCAD parcel geodatabase | 2026 **(verify)** | Unknown **(verify)** | `raw/hcad/hcad_parcels_2026.gdb/` | Oct 5, 2026 **(verify)** | Layer `Parcels`; 1,546,850 MultiPolygon Z; EPSG:2278; adds mailing address and `yr_impr`; 10,793 rows have no account number | **(verify)** |
+| OpenStreetMap streets (Overpass API) | Current | https://overpass-api.de/api/interpreter | `raw/osm/streets_area.json` | Nov 21, 2026 | All `highway` ways from motorway to residential, unclassified and living_street (no service roads, alleys or footpaths) in bbox 29.730,-95.418 to 29.755,-95.368; 1,497 ways. Used to build city blocks | ODbL; credit "© OpenStreetMap contributors" |
+| OpenStreetMap corridor and cross streets | Current | https://overpass-api.de/api/interpreter | `raw/osm/streets_corridor.json`, `raw/osm/streets_shepherd.json` | Nov 21, 2026 | Westheimer Rd, Elgin St, Dunlavy St, Montrose Blvd, Bagby St, Main St, South Shepherd Dr. Used for the corridor centerline and segment breaks | ODbL |
 | Kinder UDP parcel reference table `parcel_info_25b` | 2025 | https://www.kinderudp.org/#/datasetCatalog/b1k6nqj1g684 | `raw/hcad/parcel_info_25b_apr.csv` | Nov 21, 2026 | **Truncated** at 16 MB; parcel-to-Census-block land shares; not needed by this project | Kinder UDP member terms |
 
 ## Still to download

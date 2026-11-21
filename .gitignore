@@ -8,3 +8,7 @@ data/raw/**
 !data/raw/**/.gitkeep
 data/interim/**
 !data/interim/.gitkeep
+
+# Python environment
+.venv/
+__pycache__/

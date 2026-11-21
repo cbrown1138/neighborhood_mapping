@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { RANKINGS } from '../config'
+import { CORRIDOR_COLOR, RANKINGS, UNRANKED_COLOR } from '../config'
 
-// Legend with show/hide toggles. Counts show "—" until data is loaded.
-export default function Legend({ visible, onToggle, counts = {} }) {
+// Legend with show/hide toggles. Ranking counts show "—" until parcels are ranked.
+export default function Legend({ visible, onToggle, counts = {}, year }) {
   const [open, setOpen] = useState(true)
+  const hasRanked = RANKINGS.some((r) => counts[r.key] > 0)
 
   return (
     <aside className={`panel legend ${open ? 'is-open' : ''}`}>
@@ -29,11 +30,30 @@ export default function Legend({ visible, onToggle, counts = {} }) {
                   />
                   <span className="swatch" style={{ background: r.color }} />
                   {r.label}
-                  <span className="count">({counts[r.key] ?? '—'})</span>
+                  <span className="count">({hasRanked ? counts[r.key] : '—'})</span>
                 </label>
               </li>
             ))}
           </ul>
+
+          <ul className="legend__list legend__list--static">
+            <li>
+              <span className="swatch" style={{ background: UNRANKED_COLOR }} />
+              Not ranked yet
+              <span className="count">({counts.unranked ?? '—'})</span>
+            </li>
+            <li>
+              <span className="swatch swatch--outline" />
+              City block
+            </li>
+            <li>
+              <span className="swatch swatch--line" style={{ borderColor: CORRIDOR_COLOR }} />
+              Corridor centerline
+            </li>
+          </ul>
+          <p className="legend__note">
+            {counts.total ? `${counts.total.toLocaleString()} HCAD parcels, ${year}` : 'Loading parcels…'}
+          </p>
 
           <div className="placeholder-box">Summary stats (coming later)</div>
           <div className="placeholder-box">Address search (coming later)</div>

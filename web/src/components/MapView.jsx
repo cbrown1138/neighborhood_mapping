@@ -1,16 +1,65 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 import * as maplibregl from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
-import { BASEMAP_STYLE, INITIAL_VIEW } from '../config'
+import {
+  BASEMAP_STYLE,
+  CORRIDOR_COLOR,
+  INITIAL_VIEW,
+  RANKINGS,
+  SEGMENTS,
+  UNRANKED_COLOR,
+  dataUrls,
+} from '../config'
 
-// Full-screen MapLibre map. Data layers (parcels, boundary) get added here later.
-const MapView = forwardRef(function MapView(_props, ref) {
+const rankingColor = [
+  'match',
+  ['get', 'ranking'],
+  ...RANKINGS.flatMap((r) => [r.key, r.color]),
+  UNRANKED_COLOR,
+]
+
+// Parcels without a ranking are always shown; ranked ones follow the legend toggles.
+const parcelFilter = (visible) => [
+  'any',
+  ['!', ['has', 'ranking']],
+  ['in', ['get', 'ranking'], ['literal', RANKINGS.filter((r) => visible[r.key]).map((r) => r.key)]],
+]
+
+function popupContent(p) {
+  const root = document.createElement('div')
+  root.className = 'popup'
+  const title = document.createElement('strong')
+  title.textContent = p.name || p.address || 'No address'
+  root.append(title)
+  const rows = [
+    ['Address', p.address || '—'],
+    ['HCAD account', p.id],
+    ['Segment', `${p.segment}: ${SEGMENTS[p.segment] ?? ''}`],
+    ['Ranking', p.ranking ? p.ranking[0].toUpperCase() + p.ranking.slice(1) : 'Not ranked yet'],
+  ]
+  if (p.stacked) rows.push(['Note', 'Stacked parcel (shares a footprint, e.g. condo)'])
+  const dl = document.createElement('dl')
+  for (const [k, v] of rows) {
+    const dt = document.createElement('dt')
+    dt.textContent = k
+    const dd = document.createElement('dd')
+    dd.textContent = v
+    dl.append(dt, dd)
+  }
+  root.append(dl)
+  return root
+}
+
+// Full-screen MapLibre map with the corridor parcels.
+const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
+  const visibleRef = useRef(visible)
+  visibleRef.current = visible
 
   useImperativeHandle(ref, () => ({
     resetView() {
-      mapRef.current?.flyTo({ ...INITIAL_VIEW, essential: true })
+      mapRef.current?.fitBounds(INITIAL_VIEW.bounds, { padding: INITIAL_VIEW.padding })
     },
   }))
 
@@ -18,23 +67,102 @@ const MapView = forwardRef(function MapView(_props, ref) {
     const map = new maplibregl.Map({
       container: containerRef.current,
       style: BASEMAP_STYLE,
-      center: INITIAL_VIEW.center,
-      zoom: INITIAL_VIEW.zoom,
+      bounds: INITIAL_VIEW.bounds,
+      fitBoundsOptions: { padding: INITIAL_VIEW.padding },
       attributionControl: { compact: true },
     })
     map.addControl(new maplibregl.NavigationControl(), 'top-right')
     map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }), 'bottom-right')
     mapRef.current = map
 
-    // TODO: on 'load', add the boundary and parcel sources/layers.
+    const urls = dataUrls(year)
+    let hoveredId = null
+    const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '280px' })
+
+    map.on('load', async () => {
+      const parcels = await fetch(urls.parcels).then((r) => r.json())
+      onData?.(parcels)
+
+      map.addSource('parcels', { type: 'geojson', data: parcels, promoteId: 'id' })
+      map.addSource('blocks', { type: 'geojson', data: urls.blocks })
+      map.addSource('corridor', { type: 'geojson', data: urls.corridor })
+
+      map.addLayer({
+        id: 'parcels-fill',
+        type: 'fill',
+        source: 'parcels',
+        filter: parcelFilter(visibleRef.current),
+        paint: { 'fill-color': rankingColor, 'fill-opacity': 0.85 },
+      })
+      map.addLayer({
+        id: 'parcels-line',
+        type: 'line',
+        source: 'parcels',
+        filter: parcelFilter(visibleRef.current),
+        paint: {
+          'line-color': '#ffffff',
+          'line-width': ['interpolate', ['linear'], ['zoom'], 13, 0.3, 17, 1.5],
+        },
+      })
+      map.addLayer({
+        id: 'blocks-line',
+        type: 'line',
+        source: 'blocks',
+        paint: {
+          'line-color': '#5b6470',
+          'line-width': ['interpolate', ['linear'], ['zoom'], 13, 0.8, 17, 2],
+        },
+      })
+      map.addLayer({
+        id: 'corridor-line',
+        type: 'line',
+        source: 'corridor',
+        paint: { 'line-color': CORRIDOR_COLOR, 'line-width': 2, 'line-dasharray': [2, 1.5] },
+      })
+      map.addLayer({
+        id: 'parcels-highlight',
+        type: 'line',
+        source: 'parcels',
+        paint: {
+          'line-color': '#111111',
+          'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 2.5, 0],
+        },
+      })
+
+      map.on('mousemove', 'parcels-fill', (e) => {
+        map.getCanvas().style.cursor = 'pointer'
+        const id = e.features[0]?.id
+        if (id === hoveredId) return
+        if (hoveredId != null) map.setFeatureState({ source: 'parcels', id: hoveredId }, { hover: false })
+        hoveredId = id
+        map.setFeatureState({ source: 'parcels', id }, { hover: true })
+      })
+      map.on('mouseleave', 'parcels-fill', () => {
+        map.getCanvas().style.cursor = ''
+        if (hoveredId != null) map.setFeatureState({ source: 'parcels', id: hoveredId }, { hover: false })
+        hoveredId = null
+      })
+      map.on('click', 'parcels-fill', (e) => {
+        popup.setLngLat(e.lngLat).setDOMContent(popupContent(e.features[0].properties)).addTo(map)
+      })
+    })
 
     return () => {
+      popup.remove()
       map.remove()
       mapRef.current = null
     }
-  }, [])
+  }, [year, onData])
 
-  return <div ref={containerRef} className="map" aria-label="Map of Houston" />
+  // Apply legend toggles.
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map?.getLayer('parcels-fill')) return
+    map.setFilter('parcels-fill', parcelFilter(visible))
+    map.setFilter('parcels-line', parcelFilter(visible))
+  }, [visible])
+
+  return <div ref={containerRef} className="map" aria-label="Map of the Lower Westheimer corridor" />
 })
 
 export default MapView
