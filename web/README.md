@@ -50,13 +50,22 @@ python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 
 ### Rankings
 
-`scripts/rank_corridor_parcels.py` grades every parcel and adds `score` (−1 to +1), `ranking` (`positive`, `neutral`, `negative`) and `state_class` to the parcels file, and `category` and `ranking` to each business.
+`scripts/rank_corridor_parcels.py` grades every parcel and adds `score` (−1 to +1), `ranking` (`positive`, `neutral`, `negative`), `basis`, `category` and `state_class` to the parcels file, and `category` and `ranking` to each business. The first rule that applies sets the grade:
 
-- Each business is ranked by its HCAD SIC code using `../data/reference/crosswalk.csv`: **+1** positive, **0** neutral (offices, trades), **−1** negative, blank = left out. `../data/reference/business-overrides.csv` holds per-business exceptions (Shake Shack is a fast-food chain without a drive-thru, so +1).
-- A parcel's score is the floor-area-weighted mean of its businesses' rankings. A business with no square footage on file gets the median (2,000 sq ft).
-- Parcels with no business are neutral (0) if residential (HCAD state class A, B, O or Z), otherwise unranked.
-- The map colors parcels on a scale from orange (−1) through gray (0) to blue (+1).
+| `basis` | Rule | Score | 2024 parcels |
+| --- | --- | --- | --- |
+| `override` | Listed in `../data/reference/parcel-overrides.csv` (Houston Community College campus) | as listed | 13 |
+| `businesses` | Floor-area-weighted mean of its businesses' rankings from `../data/reference/crosswalk.csv` (by SIC code) and `business-overrides.csv` (Shake Shack +1). A business with no square footage gets the median, 2,000 sq ft | −1 to +1 | 135 |
+| `residential` | HCAD state class A, B, O or Z, no business | 0 | 611 |
+| `gas station` | Convenience-market building plus fuel tanks or service-station paving | −1 | 1 |
+| `building` | Commercial building with no business on file, ranked by HCAD building type in `../data/reference/building-types.csv`, weighted by building floor area | −1 to +1 | 50 |
+| `parking` | No building, paving covers at least half the land | −1 | 35 |
+| `public strip` | No building, owned by the City of Houston or Harris County | 0 | 35 |
+| `vacant` | Any other land with no building | −1 | 50 |
+| (none) | No HCAD account record | unranked | 3 |
 
-When a new SIC code shows up (another year, a wider area), the script stops and lists the codes to add to the crosswalk.
+The map colors parcels on a scale from orange (−1) through gray (0) to blue (+1), and the popup shows the basis.
+
+When a SIC code or building type the rules need isn't in the reference files (another year, a wider area), the script stops and lists the codes to add.
 
 Parcels have no `ranking` yet and draw in light gray. Once a `ranking` field (`positive`, `negative` or `neutral`) is added, they pick up the legend colors and the toggles filter them. To add another year, add it to `PARCELS` in the script and to `YEARS` in `src/config.js`.

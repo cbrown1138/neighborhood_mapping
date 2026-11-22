@@ -22,6 +22,18 @@ const rankingColor = [
 ]
 
 const RANK_LABEL = { 1: 'Positive', 0: 'Neutral', '-1': 'Negative' }
+// How the parcel was graded (set by scripts/rank_corridor_parcels.py).
+const BASIS_LABEL = {
+  businesses: (p, b) => (b.length > 1 ? 'Businesses, weighted by floor area' : 'Business on the parcel'),
+  override: (p) => p.category,
+  residential: () => 'Residential parcel',
+  'gas station': () => 'Gas station (HCAD building and fuel tanks)',
+  building: (p) => `HCAD building type, no business on file: ${p.category}`,
+  parking: () => 'Surface parking (no building, mostly paved)',
+  'public strip': () => 'City or county right-of-way strip',
+  vacant: () => 'Vacant land (no building)',
+}
+
 const formatScore = (s) => (s > 0 ? `+${s.toFixed(2)}` : s.toFixed(2))
 
 // Parcels without a ranking are always shown; ranked ones follow the legend toggles.
@@ -42,7 +54,7 @@ function businessList(businesses) {
   if (!businesses.length) {
     const none = document.createElement('p')
     none.className = 'popup__empty'
-    none.textContent = 'No HCAD business accounts at this parcel.'
+    none.textContent = 'No HCAD business accounts on file for this parcel.'
     section.append(none)
     return section
   }
@@ -92,11 +104,11 @@ function popupContent(p, businesses) {
       'Ranking',
       p.ranking
         ? `${p.ranking[0].toUpperCase() + p.ranking.slice(1)} (${formatScore(p.score)})`
-        : 'Not ranked (no business found)',
+        : 'Not ranked (no HCAD record)',
     ],
   ]
-  if (p.ranking && !businesses.length) rows.push(['Basis', 'Residential parcel'])
-  else if (businesses.length > 1) rows.push(['Basis', 'Weighted by each business’s floor area'])
+  const basis = BASIS_LABEL[p.basis]?.(p, businesses)
+  if (basis) rows.push(['Basis', basis])
   if (p.stacked) rows.push(['Note', 'Stacked parcel (shares a footprint, e.g. condo)'])
   const dl = document.createElement('dl')
   for (const [k, v] of rows) {
