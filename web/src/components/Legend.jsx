@@ -39,7 +39,7 @@ export default function Legend({ visible, onToggle, counts = {}, year }) {
           <ul className="legend__list legend__list--static">
             <li>
               <span className="swatch" style={{ background: UNRANKED_COLOR }} />
-              Not ranked yet
+              Not ranked
               <span className="count">({counts.unranked ?? '—'})</span>
             </li>
             <li>
@@ -51,6 +51,13 @@ export default function Legend({ visible, onToggle, counts = {}, year }) {
               Corridor centerline
             </li>
           </ul>
+          <div className="legend__scale" aria-hidden="true">
+            <span style={{ background: `linear-gradient(to right, ${RANKINGS[2].color}, ${RANKINGS[1].color}, ${RANKINGS[0].color})` }} />
+            <div><small>−1</small><small>0</small><small>+1</small></div>
+          </div>
+          <p className="legend__note">
+            Parcel score: floor-area-weighted mean of its businesses (+1 positive, 0 neutral, −1 negative). Homes are neutral.
+          </p>
           <p className="legend__note">
             {counts.total ? `${counts.total.toLocaleString()} HCAD parcels, ${year}` : 'Loading parcels…'}
           </p>

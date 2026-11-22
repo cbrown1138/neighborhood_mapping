@@ -7,7 +7,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 900,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0180470010007": [
@@ -18,7 +20,9 @@
    "sic": "5812M",
    "sic_description": "RESTAURANT - COFFEE SHOP",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   }
  ],
  "0180500000011": [
@@ -29,7 +33,9 @@
    "sic": "5713",
    "sic_description": "FLOOR COVERING - CARPET TILE WOOD",
    "sqft": 4000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2318195",
@@ -38,7 +44,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0180510000003": [
@@ -49,7 +57,9 @@
    "sic": "7011A",
    "sic_description": "MOTEL",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Short-term rental",
+   "ranking": null
   }
  ],
  "0291610000004": [
@@ -60,7 +70,9 @@
    "sic": "5411E",
    "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
    "sqft": 1850,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Gas station",
+   "ranking": -1
   },
   {
    "account": "2149260",
@@ -69,7 +81,9 @@
    "sic": "5812S",
    "sic_description": "RESTAURANT - GOURMET COFFEE",
    "sqft": 2500,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "0645909",
@@ -78,7 +92,9 @@
    "sic": "7699D",
    "sic_description": "LOCKSMITH & KEY",
    "sqft": 610,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "2268442",
@@ -87,7 +103,9 @@
    "sic": "7212",
    "sic_description": "DRY CLEANER - PICKUP STATION",
    "sqft": 700,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "0698321",
@@ -96,7 +114,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 3000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "0268474",
@@ -105,7 +125,9 @@
    "sic": "8939D",
    "sic_description": "OFFICE - GENERAL 5000-9999 SQ FT",
    "sqft": 8000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0291630000004": [
@@ -116,7 +138,9 @@
    "sic": "7991",
    "sic_description": "CLUBS - PHYSICAL FITNESS GYM",
    "sqft": 2500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Sports / fitness",
+   "ranking": 1
   },
   {
    "account": "2167653",
@@ -125,7 +149,9 @@
    "sic": "7379",
    "sic_description": "COMPUTER RELATED SERVICES NEC",
    "sqft": 1325,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0291720070011": [
@@ -136,7 +162,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 1520,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0291720070012": [
@@ -147,7 +175,9 @@
    "sic": "5632",
    "sic_description": "CLOTHING WOMENS ACCESSORY",
    "sqft": 1100,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2324205",
@@ -156,7 +186,9 @@
    "sic": "5932A",
    "sic_description": "ANTIQUE SHOP",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2324209",
@@ -165,7 +197,9 @@
    "sic": "5812D",
    "sic_description": "RESTAURANT - ICE CREAM",
    "sqft": 900,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "0832990",
@@ -174,7 +208,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 2750,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "0041317",
@@ -183,7 +219,9 @@
    "sic": "5251",
    "sic_description": "HARDWARE STORES",
    "sqft": 13790,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2159205",
@@ -192,7 +230,9 @@
    "sic": "5995",
    "sic_description": "OPTICAL GOODS",
    "sqft": 1100,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2381220",
@@ -201,7 +241,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 3325,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2381132",
@@ -210,7 +252,9 @@
    "sic": "5661",
    "sic_description": "CLOTHING SHOES - FAMILY",
    "sqft": 1200,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2381136",
@@ -219,7 +263,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": null,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0291720120001": [
@@ -230,7 +276,9 @@
    "sic": "5812C",
    "sic_description": "RESTAURANT - FAST FOOD CHAINS",
    "sqft": 3591,
-   "match": "exact"
+   "match": "exact",
+   "category": "Drive-thru restaurant",
+   "ranking": -1
   }
  ],
  "0291720190001": [
@@ -241,7 +289,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0442550000020": [
@@ -252,7 +302,9 @@
    "sic": "5999I",
    "sic_description": "MOBILE PHONES & ACCESSORIES",
    "sqft": 2400,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2159221",
@@ -261,7 +313,9 @@
    "sic": "6732",
    "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0442550000046": [
@@ -272,7 +326,9 @@
    "sic": "5632",
    "sic_description": "CLOTHING WOMENS ACCESSORY",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0442550000055": [
@@ -283,7 +339,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3200,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0442600000001": [
@@ -294,7 +352,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 1535,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2323765",
@@ -303,7 +363,9 @@
    "sic": "7299J",
    "sic_description": "SKIN CARE / FACIAL SERVICE",
    "sqft": 1883,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "0268759",
@@ -312,7 +374,9 @@
    "sic": "8021",
    "sic_description": "DENTIST",
    "sqft": 1377,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2028832",
@@ -321,7 +385,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 5500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "0914959",
@@ -330,7 +396,9 @@
    "sic": "7212",
    "sic_description": "DRY CLEANER - PICKUP STATION",
    "sqft": 800,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "2381586",
@@ -339,7 +407,9 @@
    "sic": "8011B",
    "sic_description": "DOCTOR - CLINICS",
    "sqft": 1489,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "0457333",
@@ -348,7 +418,9 @@
    "sic": "5812B",
    "sic_description": "RESTAURANT - DELICATESSENS",
    "sqft": 4333,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2148975",
@@ -357,7 +429,9 @@
    "sic": "7911",
    "sic_description": "DANCE HALLS - STUDIOS - SCHOOL",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Sports / fitness",
+   "ranking": 1
   },
   {
    "account": "2402439",
@@ -366,7 +440,9 @@
    "sic": "0752A",
    "sic_description": "PET GROOMING",
    "sqft": 1223,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "1036365",
@@ -375,7 +451,9 @@
    "sic": "8043",
    "sic_description": "DOCTOR - PODIATRIST",
    "sqft": 1080,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2065013",
@@ -384,7 +462,9 @@
    "sic": "7241",
    "sic_description": "BARBER SHOPS",
    "sqft": 1000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "0550211",
@@ -393,7 +473,9 @@
    "sic": "7212",
    "sic_description": "DRY CLEANER - PICKUP STATION",
    "sqft": 1500,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0442600000005": [
@@ -404,7 +486,9 @@
    "sic": "5461A",
    "sic_description": "DONUTS",
    "sqft": 1035,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   }
  ],
  "0520670620001": [
@@ -415,7 +499,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0520670620002": [
@@ -426,7 +512,9 @@
    "sic": "8049A",
    "sic_description": "ACUPUNCTURIST",
    "sqft": 1300,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0520670630001": [
@@ -437,7 +525,9 @@
    "sic": "1711",
    "sic_description": "CONTRACTOR - PLUMBING",
    "sqft": 800,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Trade / wholesale",
+   "ranking": 0
   }
  ],
  "0542170000001": [
@@ -448,7 +538,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 5000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0542170000003": [
@@ -459,7 +551,9 @@
    "sic": "7538",
    "sic_description": "AUTO REPAIR - GENERAL",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Auto shop",
+   "ranking": -1
   }
  ],
  "0542180000001": [
@@ -470,7 +564,9 @@
    "sic": "9199L",
    "sic_description": "GOVERNMENT - LOCAL",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Community / school",
+   "ranking": 1
   }
  ],
  "0542190000001": [
@@ -481,7 +577,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 2000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0542190000004": [
@@ -492,7 +590,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0542300000018": [
@@ -503,7 +603,9 @@
    "sic": "5621",
    "sic_description": "CLOTHING WOMENS",
    "sqft": 1250,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0572880000005": [
@@ -514,7 +616,9 @@
    "sic": "0782",
    "sic_description": "LAWN & GARDEN SERVICES",
    "sqft": 1200,
-   "match": "exact"
+   "match": "exact",
+   "category": "Trade / wholesale",
+   "ranking": 0
   }
  ],
  "0572880000011": [
@@ -525,7 +629,9 @@
    "sic": "5099",
    "sic_description": "DURABLE GOODS NEC",
    "sqft": 5000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Trade / wholesale",
+   "ranking": 0
   }
  ],
  "0572880000012": [
@@ -536,7 +642,9 @@
    "sic": "6732",
    "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
    "sqft": 5000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0640530000006": [
@@ -547,7 +655,9 @@
    "sic": "5944A",
    "sic_description": "JEWELRY - COSTUME",
    "sqft": 900,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "1197510010001": [
@@ -558,7 +668,9 @@
    "sic": "4225B",
    "sic_description": "STORAGE - MINI WAREHOUSE",
    "sqft": 600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Storage facility",
+   "ranking": -1
   }
  ],
  "1254860010001": [
@@ -569,7 +681,9 @@
    "sic": "5087C",
    "sic_description": "BEAUTY & BARBER SUPPLY",
    "sqft": 1504,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "0899894",
@@ -578,7 +692,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 5500,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2356068",
@@ -587,7 +703,9 @@
    "sic": "5912A",
    "sic_description": "PHARMACY",
    "sqft": 2000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2140780",
@@ -596,7 +714,9 @@
    "sic": "7291",
    "sic_description": "INCOME TAX SERVICE 0-9999 SQ FT",
    "sqft": 1600,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2342103",
@@ -605,7 +725,9 @@
    "sic": "7299D",
    "sic_description": "MASSAGE THERAPY",
    "sqft": 1950,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "2059822",
@@ -614,7 +736,9 @@
    "sic": "5719B",
    "sic_description": "FURNITURE - BEDDING",
    "sqft": 4500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Mattress store",
+   "ranking": -1
   },
   {
    "account": "2380974",
@@ -623,7 +747,9 @@
    "sic": "8093B",
    "sic_description": "CLINICS - PHYSICAL THERAPY",
    "sqft": 9009,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2415465",
@@ -632,7 +758,9 @@
    "sic": "5461B",
    "sic_description": "BAKERY - BAKE & SELL",
    "sqft": 1120,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "2380969",
@@ -641,7 +769,9 @@
    "sic": "7299E",
    "sic_description": "NAIL SALONS",
    "sqft": 5363,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2324553",
@@ -650,7 +780,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3900,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2381118",
@@ -659,7 +791,9 @@
    "sic": "7999C",
    "sic_description": "MARTIAL ARTS STUDIOS",
    "sqft": 1235,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Sports / fitness",
+   "ranking": 1
   },
   {
    "account": "2380958",
@@ -668,7 +802,9 @@
    "sic": "7299J",
    "sic_description": "SKIN CARE / FACIAL SERVICE",
    "sqft": 1080,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2380962",
@@ -677,7 +813,9 @@
    "sic": "8021A",
    "sic_description": "DENTIST - ORTHODONTIST",
    "sqft": 1504,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2347540",
@@ -686,7 +824,9 @@
    "sic": "5922A",
    "sic_description": "BEER & WINE - INV ONLY",
    "sqft": 350,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2347538",
@@ -695,7 +835,9 @@
    "sic": "5311A",
    "sic_description": "DISCOUNT DEPARTMENT STORES",
    "sqft": 63000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "0961846",
@@ -704,7 +846,9 @@
    "sic": "5812T",
    "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
    "sqft": 1200,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "2159161",
@@ -713,7 +857,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 1000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "1271220010003": [
@@ -724,7 +870,9 @@
    "sic": "5932A",
    "sic_description": "ANTIQUE SHOP",
    "sqft": 2340,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "1297150010001": [
@@ -735,7 +883,9 @@
    "sic": "5411E",
    "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Gas station",
+   "ranking": -1
   }
  ],
  "1323900010001": [
@@ -746,7 +896,9 @@
    "sic": "5932A",
    "sic_description": "ANTIQUE SHOP",
    "sqft": 400,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2284459",
@@ -755,7 +907,9 @@
    "sic": "5461A",
    "sic_description": "DONUTS",
    "sqft": 3605,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "2317778",
@@ -764,7 +918,9 @@
    "sic": "5947",
    "sic_description": "GIFT/NOVELTY STORES",
    "sqft": 1207,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "1446040010001": [
@@ -775,7 +931,9 @@
    "sic": "5812D",
    "sic_description": "RESTAURANT - ICE CREAM",
    "sqft": 3694,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0180010000001": [
@@ -786,7 +944,9 @@
    "sic": "5094",
    "sic_description": "JEWELRY",
    "sqft": 750,
-   "match": "exact"
+   "match": "exact",
+   "category": "Trade / wholesale",
+   "ranking": 0
   }
  ],
  "0180020000001": [
@@ -797,7 +957,9 @@
    "sic": "7999D",
    "sic_description": "POOL HALLS",
    "sqft": 8651,
-   "match": "exact"
+   "match": "exact",
+   "category": "Sports / fitness",
+   "ranking": 1
   }
  ],
  "0180020000003": [
@@ -808,7 +970,9 @@
    "sic": "5947",
    "sic_description": "GIFT/NOVELTY STORES",
    "sqft": 1143,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2393067",
@@ -817,7 +981,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2245,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2081621",
@@ -826,7 +992,9 @@
    "sic": "5999P",
    "sic_description": "MED EQUIP HOME CARE PRODUCT",
    "sqft": 4100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2393050",
@@ -835,7 +1003,9 @@
    "sic": "5461A",
    "sic_description": "DONUTS",
    "sqft": 3000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   }
  ],
  "0180020010001": [
@@ -846,7 +1016,9 @@
    "sic": "0005",
    "sic_description": "M&E &/OR F&F ONLY",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Equipment only",
+   "ranking": null
   },
   {
    "account": "2319210",
@@ -855,7 +1027,9 @@
    "sic": "6732",
    "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
    "sqft": 40000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180470010009": [
@@ -866,7 +1040,9 @@
    "sic": "5999C",
    "sic_description": "COSMETICS",
    "sqft": 2600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2045809",
@@ -875,7 +1051,9 @@
    "sic": "5621",
    "sic_description": "CLOTHING WOMENS",
    "sqft": 5000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2311531",
@@ -884,7 +1062,9 @@
    "sic": "5999C",
    "sic_description": "COSMETICS",
    "sqft": 1600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180470010011": [
@@ -895,7 +1075,9 @@
    "sic": "5932B",
    "sic_description": "CLOTHING - USED",
    "sqft": 8000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180470010014": [
@@ -906,7 +1088,9 @@
    "sic": "5932B",
    "sic_description": "CLOTHING - USED",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2002943",
@@ -915,7 +1099,9 @@
    "sic": "5813A",
    "sic_description": "DRINKING PLACES - BEER/WINE",
    "sqft": 2800,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   },
   {
    "account": "2094214",
@@ -924,7 +1110,9 @@
    "sic": "5941C",
    "sic_description": "SPORTING GOODS",
    "sqft": 700,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180470010015": [
@@ -935,7 +1123,9 @@
    "sic": "5621",
    "sic_description": "CLOTHING WOMENS",
    "sqft": 2400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180470010016": [
@@ -946,7 +1136,9 @@
    "sic": "5932B",
    "sic_description": "CLOTHING - USED",
    "sqft": 1900,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180470010019": [
@@ -957,7 +1149,9 @@
    "sic": "7215",
    "sic_description": "WASHATERIAS",
    "sqft": 2600,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "0793730",
@@ -966,7 +1160,9 @@
    "sic": "7219",
    "sic_description": "ALTERATIONS & TAILOR SERVICE",
    "sqft": 600,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "2392811",
@@ -975,7 +1171,9 @@
    "sic": "5812M",
    "sic_description": "RESTAURANT - COFFEE SHOP",
    "sqft": 2400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   }
  ],
  "0180470010020": [
@@ -986,7 +1184,9 @@
    "sic": "5993A",
    "sic_description": "VAPOR / E CIG STORE",
    "sqft": 1500,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Smoke / vape shop",
+   "ranking": -1
   },
   {
    "account": "2302054",
@@ -995,7 +1195,9 @@
    "sic": "5993A",
    "sic_description": "VAPOR / E CIG STORE",
    "sqft": 400,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Smoke / vape shop",
+   "ranking": -1
   }
  ],
  "0180470010024": [
@@ -1006,7 +1208,9 @@
    "sic": "5932B",
    "sic_description": "CLOTHING - USED",
    "sqft": 3600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0180480000001": [
@@ -1017,7 +1221,9 @@
    "sic": "5813F",
    "sic_description": "DRINKING PLACES - PUBS/TAVERNS",
    "sqft": 4700,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   }
  ],
  "0180480000005": [
@@ -1028,7 +1234,9 @@
    "sic": "0742",
    "sic_description": "VETERINARIANS - PETS",
    "sqft": 4600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0180490000005": [
@@ -1039,7 +1247,9 @@
    "sic": "5411D",
    "sic_description": "CONVEN STORE /NO GAS SOLE OWNER",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Corner store",
+   "ranking": 1
   },
   {
    "account": "0064651",
@@ -1048,7 +1258,9 @@
    "sic": "7299H",
    "sic_description": "TATTOO SHOPS",
    "sqft": 1800,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0261730000017": [
@@ -1059,7 +1271,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261740000001": [
@@ -1070,7 +1284,9 @@
    "sic": "5947D",
    "sic_description": "LINGERIE APPAREL AND NOVELTIES",
    "sqft": 4030,
-   "match": "exact"
+   "match": "exact",
+   "category": "Adult store",
+   "ranking": -1
   }
  ],
  "0261740000006": [
@@ -1081,7 +1297,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 6749,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2379961",
@@ -1090,7 +1308,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 1270,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "0815395",
@@ -1099,7 +1319,9 @@
    "sic": "7334",
    "sic_description": "PHOTOCOPYING SERVICE",
    "sqft": 7555,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "2253982",
@@ -1108,7 +1330,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2192,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2358837",
@@ -1117,7 +1341,9 @@
    "sic": "5993",
    "sic_description": "TOBACCO & PIPE SHOP",
    "sqft": 1415,
-   "match": "exact"
+   "match": "exact",
+   "category": "Smoke / vape shop",
+   "ranking": -1
   },
   {
    "account": "2392474",
@@ -1126,7 +1352,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 2060,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0261740000010": [
@@ -1137,7 +1365,9 @@
    "sic": "6732",
    "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
    "sqft": 7563,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0261740000013": [
@@ -1148,7 +1378,9 @@
    "sic": "5812T",
    "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
    "sqft": 1993,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   }
  ],
  "0261950000001": [
@@ -1159,7 +1391,9 @@
    "sic": "5719F",
    "sic_description": "LIGHTING FIXTURES",
    "sqft": 4200,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0261950000003": [
@@ -1170,7 +1404,9 @@
    "sic": "5812H",
    "sic_description": "RESTAURANT - PIZZA",
    "sqft": 1355,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261970000002": [
@@ -1181,7 +1417,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3353,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0262060000001": [
@@ -1192,7 +1430,9 @@
    "sic": "5932F",
    "sic_description": "RESALE SHOP",
    "sqft": 8600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0262060000003": [
@@ -1203,7 +1443,9 @@
    "sic": "5993",
    "sic_description": "TOBACCO & PIPE SHOP",
    "sqft": 1300,
-   "match": "exact"
+   "match": "exact",
+   "category": "Smoke / vape shop",
+   "ranking": -1
   }
  ],
  "0262060000011": [
@@ -1214,7 +1456,9 @@
    "sic": "7389G",
    "sic_description": "SIGN PAINTING",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Trade / wholesale",
+   "ranking": 0
   }
  ],
  "0262060000018": [
@@ -1225,7 +1469,9 @@
    "sic": "7299H",
    "sic_description": "TATTOO SHOPS",
    "sqft": 980,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0262060000029": [
@@ -1236,7 +1482,9 @@
    "sic": "5813F",
    "sic_description": "DRINKING PLACES - PUBS/TAVERNS",
    "sqft": 2600,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Bar",
+   "ranking": 1
   },
   {
    "account": "0692270",
@@ -1245,7 +1493,9 @@
    "sic": "9199L",
    "sic_description": "GOVERNMENT - LOCAL",
    "sqft": 2400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Community / school",
+   "ranking": 1
   }
  ],
  "0382360000001": [
@@ -1256,7 +1506,9 @@
    "sic": "5813A",
    "sic_description": "DRINKING PLACES - BEER/WINE",
    "sqft": 1400,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Bar",
+   "ranking": 1
   },
   {
    "account": "2315118",
@@ -1265,7 +1517,9 @@
    "sic": "5812T",
    "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
    "sqft": 1200,
-   "match": "exact"
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "0262793",
@@ -1274,7 +1528,9 @@
    "sic": "5632",
    "sic_description": "CLOTHING WOMENS ACCESSORY",
    "sqft": 1200,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0382450000001": [
@@ -1285,7 +1541,9 @@
    "sic": "5813B",
    "sic_description": "DRINKING PLACES - SPORTS BAR",
    "sqft": 2900,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   },
   {
    "account": "2143947",
@@ -1294,7 +1552,9 @@
    "sic": "5813F",
    "sic_description": "DRINKING PLACES - PUBS/TAVERNS",
    "sqft": 4000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   }
  ],
  "0382450000003": [
@@ -1305,7 +1565,9 @@
    "sic": "5947",
    "sic_description": "GIFT/NOVELTY STORES",
    "sqft": 1823,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0382460000006": [
@@ -1316,7 +1578,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0382460000013": [
@@ -1327,7 +1591,9 @@
    "sic": "7241",
    "sic_description": "BARBER SHOPS",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "0382530000002": [
@@ -1338,7 +1604,9 @@
    "sic": "5993A",
    "sic_description": "VAPOR / E CIG STORE",
    "sqft": 2490,
-   "match": "exact"
+   "match": "exact",
+   "category": "Smoke / vape shop",
+   "ranking": -1
   }
  ],
  "0382530000003": [
@@ -1349,7 +1617,9 @@
    "sic": "7299H",
    "sic_description": "TATTOO SHOPS",
    "sqft": 1608,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0510710000004": [
@@ -1360,7 +1630,9 @@
    "sic": "5812M",
    "sic_description": "RESTAURANT - COFFEE SHOP",
    "sqft": 1350,
-   "match": "exact"
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   }
  ],
  "0510720000005": [
@@ -1371,7 +1643,9 @@
    "sic": "5411E",
    "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
    "sqft": 2400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Gas station",
+   "ranking": -1
   }
  ],
  "0510720000007": [
@@ -1382,7 +1656,9 @@
    "sic": "5812H",
    "sic_description": "RESTAURANT - PIZZA",
    "sqft": 1100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0522290000002": [
@@ -1393,7 +1669,9 @@
    "sic": "7299H",
    "sic_description": "TATTOO SHOPS",
    "sqft": 1200,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0522290000003": [
@@ -1404,7 +1682,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 1600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0522290000007": [
@@ -1415,7 +1695,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2491,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0522300000021": [
@@ -1426,7 +1708,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 250,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2319048",
@@ -1435,7 +1719,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 150,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2319056",
@@ -1444,7 +1730,9 @@
    "sic": "6411A",
    "sic_description": "INSURANCE 0-999 SQ FT",
    "sqft": 150,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2318843",
@@ -1453,7 +1741,9 @@
    "sic": "8939A",
    "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
    "sqft": 400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "1211140020001": [
@@ -1464,7 +1754,9 @@
    "sic": "5813A",
    "sic_description": "DRINKING PLACES - BEER/WINE",
    "sqft": 4737,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   }
  ],
  "1219610010002": [
@@ -1475,7 +1767,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 4100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1234010010001": [
@@ -1486,7 +1780,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 1124,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1273330010001": [
@@ -1497,7 +1793,9 @@
    "sic": "6531",
    "sic_description": "REAL ESTATE AGENTS",
    "sqft": 1100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "1346650010001": [
@@ -1508,7 +1806,9 @@
    "sic": "5812C",
    "sic_description": "RESTAURANT - FAST FOOD CHAINS",
    "sqft": 3910,
-   "match": "exact"
+   "match": "exact",
+   "category": "Drive-thru restaurant",
+   "ranking": -1
   }
  ],
  "1380830010001": [
@@ -1519,7 +1819,9 @@
    "sic": "5932F",
    "sic_description": "RESALE SHOP",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "1389570010001": [
@@ -1530,7 +1832,9 @@
    "sic": "5719H",
    "sic_description": "LINEN & BEDDING",
    "sqft": 8600,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2362405",
@@ -1539,7 +1843,9 @@
    "sic": "5812F",
    "sic_description": "RESTAURANT - FINE DINING",
    "sqft": 1500,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2318630",
@@ -1548,7 +1854,9 @@
    "sic": "5812F",
    "sic_description": "RESTAURANT - FINE DINING",
    "sqft": 2624,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2318635",
@@ -1557,7 +1865,9 @@
    "sic": "5812F",
    "sic_description": "RESTAURANT - FINE DINING",
    "sqft": 8760,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1400550010001": [
@@ -1568,7 +1878,9 @@
    "sic": "5812C",
    "sic_description": "RESTAURANT - FAST FOOD CHAINS",
    "sqft": 3698,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0041380000004": [
@@ -1579,7 +1891,9 @@
    "sic": "7389",
    "sic_description": "BUSINESS SERVICES - MISC",
    "sqft": 3948,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0041390000010": [
@@ -1590,7 +1904,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 1100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0041390000014": [
@@ -1601,7 +1917,9 @@
    "sic": "5231",
    "sic_description": "PAINT STORES",
    "sqft": 4606,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0041390000015": [
@@ -1612,7 +1930,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 1936,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0041400000004": [
@@ -1623,7 +1943,9 @@
    "sic": "6411B",
    "sic_description": "INSURANCE 1000-2499 SQ FT",
    "sqft": 1050,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0041400000008": [
@@ -1634,7 +1956,9 @@
    "sic": "5813D",
    "sic_description": "DRINKING PLACES - NIGHT CLUB",
    "sqft": 8679,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Bar",
+   "ranking": 1
   }
  ],
  "0041410000018": [
@@ -1645,7 +1969,9 @@
    "sic": "5999D",
    "sic_description": "FRAME & PICTURE SHOPS",
    "sqft": 2400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0041410000023": [
@@ -1656,7 +1982,9 @@
    "sic": "8021",
    "sic_description": "DENTIST",
    "sqft": 2948,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0041410010001": [
@@ -1667,7 +1995,9 @@
    "sic": "7991",
    "sic_description": "CLUBS - PHYSICAL FITNESS GYM",
    "sqft": 7749,
-   "match": "exact"
+   "match": "exact",
+   "category": "Sports / fitness",
+   "ranking": 1
   }
  ],
  "0041410020001": [
@@ -1678,7 +2008,9 @@
    "sic": "5812H",
    "sic_description": "RESTAURANT - PIZZA",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2390930",
@@ -1687,7 +2019,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2343170",
@@ -1696,7 +2030,9 @@
    "sic": "8041",
    "sic_description": "DOCTOR - CHIROPRACTOR",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2391060",
@@ -1705,7 +2041,9 @@
    "sic": "8093",
    "sic_description": "CLINICS - GENERAL MEDICAL",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0041410040001": [
@@ -1716,7 +2054,9 @@
    "sic": "8021",
    "sic_description": "DENTIST",
    "sqft": 3300,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0102490000024": [
@@ -1727,7 +2067,9 @@
    "sic": "8939A",
    "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
    "sqft": 600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0261310000003": [
@@ -1738,7 +2080,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 7890,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261310000005": [
@@ -1749,7 +2093,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 2400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261310000007": [
@@ -1760,7 +2106,9 @@
    "sic": "7299H",
    "sic_description": "TATTOO SHOPS",
    "sqft": 2716,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0261320000011": [
@@ -1771,7 +2119,9 @@
    "sic": "0742",
    "sic_description": "VETERINARIANS - PETS",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0261320000018": [
@@ -1782,7 +2132,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3178,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261330000011": [
@@ -1793,7 +2145,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0948272",
@@ -1802,7 +2156,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 240,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0261330000012": [
@@ -1813,7 +2169,9 @@
    "sic": "5813A",
    "sic_description": "DRINKING PLACES - BEER/WINE",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   }
  ],
  "0261330000014": [
@@ -1824,7 +2182,9 @@
    "sic": "8041",
    "sic_description": "DOCTOR - CHIROPRACTOR",
    "sqft": 2634,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "0823176",
@@ -1833,7 +2193,9 @@
    "sic": "5941A",
    "sic_description": "BICYCLE SHOP",
    "sqft": 2100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0261340000001": [
@@ -1844,7 +2206,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 1994,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261340000003": [
@@ -1855,7 +2219,9 @@
    "sic": "5813A",
    "sic_description": "DRINKING PLACES - BEER/WINE",
    "sqft": 620,
-   "match": "exact"
+   "match": "exact",
+   "category": "Bar",
+   "ranking": 1
   },
   {
    "account": "2318780",
@@ -1864,7 +2230,9 @@
    "sic": "8021",
    "sic_description": "DENTIST",
    "sqft": 2063,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2301062",
@@ -1873,7 +2241,9 @@
    "sic": "5812S",
    "sic_description": "RESTAURANT - GOURMET COFFEE",
    "sqft": 1050,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "2015508",
@@ -1882,7 +2252,9 @@
    "sic": "8041",
    "sic_description": "DOCTOR - CHIROPRACTOR",
    "sqft": 618,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2318789",
@@ -1891,7 +2263,9 @@
    "sic": "7299J",
    "sic_description": "SKIN CARE / FACIAL SERVICE",
    "sqft": 1700,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2393163",
@@ -1900,7 +2274,9 @@
    "sic": "5992",
    "sic_description": "FLORISTS",
    "sqft": 1087,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "0942042",
@@ -1909,7 +2285,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": null,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2444251",
@@ -1918,7 +2296,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 2800,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2283420",
@@ -1927,7 +2307,9 @@
    "sic": "5912A",
    "sic_description": "PHARMACY",
    "sqft": 2000,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2318792",
@@ -1936,7 +2318,9 @@
    "sic": "7991",
    "sic_description": "CLUBS - PHYSICAL FITNESS GYM",
    "sqft": 1600,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Sports / fitness",
+   "ranking": 1
   }
  ],
  "0261350000014": [
@@ -1947,7 +2331,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 8810,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0261350000020": [
@@ -1958,7 +2344,9 @@
    "sic": "6411B",
    "sic_description": "INSURANCE 1000-2499 SQ FT",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2158544",
@@ -1967,7 +2355,9 @@
    "sic": "5713",
    "sic_description": "FLOOR COVERING - CARPET TILE WOOD",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2319274",
@@ -1976,7 +2366,9 @@
    "sic": "6531",
    "sic_description": "REAL ESTATE AGENTS",
    "sqft": 1436,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2319266",
@@ -1985,7 +2377,9 @@
    "sic": "8939A",
    "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
    "sqft": 600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0802367",
@@ -1994,7 +2388,9 @@
    "sic": "7322",
    "sic_description": "COLLECTION AGENCIES 0-9999 SQ FT",
    "sqft": 500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Predatory finance",
+   "ranking": -1
   },
   {
    "account": "2319265",
@@ -2003,7 +2399,9 @@
    "sic": "5713",
    "sic_description": "FLOOR COVERING - CARPET TILE WOOD",
    "sqft": 600,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0261520000002": [
@@ -2014,7 +2412,9 @@
    "sic": "6732",
    "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
    "sqft": 22581,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0261520000007": [
@@ -2025,7 +2425,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2400,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "0836324",
@@ -2034,7 +2436,9 @@
    "sic": "5812T",
    "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
    "sqft": 970,
-   "match": "exact"
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "2357999",
@@ -2043,7 +2447,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3366,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0261520000010": [
@@ -2054,7 +2460,9 @@
    "sic": "8011B",
    "sic_description": "DOCTOR - CLINICS",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0261520000017": [
@@ -2065,7 +2473,9 @@
    "sic": "8939C",
    "sic_description": "OFFICE - GENERAL 2500-4999 SQ FT",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0354458",
@@ -2074,7 +2484,9 @@
    "sic": "8211E",
    "sic_description": "SCHOOL - NON-PROFIT",
    "sqft": 812,
-   "match": "exact"
+   "match": "exact",
+   "category": "School",
+   "ranking": 1
   },
   {
    "account": "2319244",
@@ -2083,7 +2495,9 @@
    "sic": "8011A",
    "sic_description": "DOCTOR - PSYCHIATRIST",
    "sqft": 1800,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0261520000019": [
@@ -2094,7 +2508,9 @@
    "sic": "7361",
    "sic_description": "EMPLOYMENT AGENCY 0-9999 SQ FT",
    "sqft": 1450,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0802017",
@@ -2103,7 +2519,9 @@
    "sic": "8099",
    "sic_description": "HEALTH & ALLIED SERVICES",
    "sqft": 11037,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   }
  ],
  "0261520000025": [
@@ -2114,7 +2532,9 @@
    "sic": "6732",
    "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
    "sqft": 9624,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0261520000029": [
@@ -2125,7 +2545,9 @@
    "sic": "8939B",
    "sic_description": "OFFICE - GENERAL 1000-2499 SQ FT",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2393354",
@@ -2134,7 +2556,9 @@
    "sic": "6141",
    "sic_description": "FINANCE CO 0-9999 SQ FT",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Predatory finance",
+   "ranking": -1
   },
   {
    "account": "2249145",
@@ -2143,7 +2567,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 3960,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2321548",
@@ -2152,7 +2578,9 @@
    "sic": "5912",
    "sic_description": "DRUG STORE",
    "sqft": 8280,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0510720000001": [
@@ -2163,7 +2591,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2280,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0510720000009": [
@@ -2174,7 +2604,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1213690010001": [
@@ -2185,7 +2617,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 1836,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2392306",
@@ -2194,7 +2628,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3544,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2254684",
@@ -2203,7 +2639,9 @@
    "sic": "8042",
    "sic_description": "DOCTOR - OPTOMETRIST",
    "sqft": 1368,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2318815",
@@ -2212,7 +2650,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2050100",
@@ -2221,7 +2661,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": 847,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2319059",
@@ -2230,7 +2672,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 1400,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2319066",
@@ -2239,7 +2683,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 1300,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2254550",
@@ -2248,7 +2694,9 @@
    "sic": "5993A",
    "sic_description": "VAPOR / E CIG STORE",
    "sqft": 865,
-   "match": "exact"
+   "match": "exact",
+   "category": "Smoke / vape shop",
+   "ranking": -1
   },
   {
    "account": "2318808",
@@ -2257,7 +2705,9 @@
    "sic": "7299J",
    "sic_description": "SKIN CARE / FACIAL SERVICE",
    "sqft": 1378,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   }
  ],
  "1229240010001": [
@@ -2268,7 +2718,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 2075,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2190866",
@@ -2277,7 +2729,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 2075,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2391053",
@@ -2286,7 +2740,9 @@
    "sic": "7299D",
    "sic_description": "MASSAGE THERAPY",
    "sqft": 1435,
-   "match": "exact"
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   },
   {
    "account": "1062200",
@@ -2295,7 +2751,9 @@
    "sic": "7299E",
    "sic_description": "NAIL SALONS",
    "sqft": 850,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2318778",
@@ -2304,7 +2762,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2075,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1245570010001": [
@@ -2315,7 +2775,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1251490010001": [
@@ -2326,7 +2788,9 @@
    "sic": "7999I",
    "sic_description": "GYMNASTIC SCHOOLS",
    "sqft": 2818,
-   "match": "exact"
+   "match": "exact",
+   "category": "Sports / fitness",
+   "ranking": 1
   }
  ],
  "1356940010001": [
@@ -2337,7 +2801,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 6784,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1360320010001": [
@@ -2348,7 +2814,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3323,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1411450010001": [
@@ -2359,7 +2827,9 @@
    "sic": "8021",
    "sic_description": "DENTIST",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2392956",
@@ -2368,7 +2838,9 @@
    "sic": "5944",
    "sic_description": "JEWELRY",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "0434526",
@@ -2377,7 +2849,9 @@
    "sic": "5995A",
    "sic_description": "OPTICAL GOODS W/OPTOMETRIST",
    "sqft": 1094,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2392860",
@@ -2386,7 +2860,9 @@
    "sic": "5621",
    "sic_description": "CLOTHING WOMENS",
    "sqft": 1672,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2215813",
@@ -2395,7 +2871,9 @@
    "sic": "7231",
    "sic_description": "BEAUTY, HAIR STYLING SALON",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2402215",
@@ -2404,7 +2882,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "0049416",
@@ -2413,7 +2893,9 @@
    "sic": "8940",
    "sic_description": "OFFICE - GENERAL 10000+ SQ FT",
    "sqft": 50017,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2392888",
@@ -2422,7 +2904,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 5500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2392929",
@@ -2431,7 +2915,9 @@
    "sic": "5944",
    "sic_description": "JEWELRY",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2277591",
@@ -2440,7 +2926,9 @@
    "sic": "8940A",
    "sic_description": "OFFICE - GENERAL NEC",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2404519",
@@ -2449,7 +2937,9 @@
    "sic": "5812G",
    "sic_description": "RESTAURANT - CAFE/DINER",
    "sqft": 3197,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2392951",
@@ -2458,7 +2948,9 @@
    "sic": "8011B",
    "sic_description": "DOCTOR - CLINICS",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2392908",
@@ -2467,7 +2959,9 @@
    "sic": "8093",
    "sic_description": "CLINICS - GENERAL MEDICAL",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Medical",
+   "ranking": 1
   },
   {
    "account": "2376330",
@@ -2476,7 +2970,9 @@
    "sic": "7991",
    "sic_description": "CLUBS - PHYSICAL FITNESS GYM",
    "sqft": 5000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Sports / fitness",
+   "ranking": 1
   },
   {
    "account": "2414958",
@@ -2485,7 +2981,9 @@
    "sic": "5611",
    "sic_description": "CLOTHING MENS & BOYS",
    "sqft": 1100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2392948",
@@ -2494,7 +2992,9 @@
    "sic": "5261",
    "sic_description": "NURSERIES",
    "sqft": 2000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2392998",
@@ -2503,7 +3003,9 @@
    "sic": "7299J",
    "sic_description": "SKIN CARE / FACIAL SERVICE",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
   },
   {
    "account": "2392941",
@@ -2512,7 +3014,9 @@
    "sic": "5812D",
    "sic_description": "RESTAURANT - ICE CREAM",
    "sqft": 800,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1457930010001": [
@@ -2523,7 +3027,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 6953,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1464780000002": [
@@ -2534,7 +3040,9 @@
    "sic": "5944",
    "sic_description": "JEWELRY",
    "sqft": 1500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   },
   {
    "account": "2397971",
@@ -2543,7 +3051,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2403286",
@@ -2552,7 +3062,9 @@
    "sic": "5621",
    "sic_description": "CLOTHING WOMENS",
    "sqft": 2392,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0132390000003": [
@@ -2563,7 +3075,9 @@
    "sic": "8939B",
    "sic_description": "OFFICE - GENERAL 1000-2499 SQ FT",
    "sqft": 1122,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0132420000003": [
@@ -2574,7 +3088,9 @@
    "sic": "5812F",
    "sic_description": "RESTAURANT - FINE DINING",
    "sqft": 20500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0132590000003": [
@@ -2585,7 +3101,9 @@
    "sic": "5949",
    "sic_description": "FABRIC STORES",
    "sqft": 15479,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0132600010001": [
@@ -2596,7 +3114,9 @@
    "sic": "5812F",
    "sic_description": "RESTAURANT - FINE DINING",
    "sqft": 7640,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2390751",
@@ -2605,7 +3125,9 @@
    "sic": "5812D",
    "sic_description": "RESTAURANT - ICE CREAM",
    "sqft": 1530,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2346432",
@@ -2614,7 +3136,9 @@
    "sic": "5812Q",
    "sic_description": "RESTAURANT - BBQ",
    "sqft": 6777,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2278142",
@@ -2623,7 +3147,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 2450,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   },
   {
    "account": "2351665",
@@ -2632,7 +3158,9 @@
    "sic": "5812T",
    "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
    "sqft": 2018,
-   "match": "exact"
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
   },
   {
    "account": "2119234",
@@ -2641,7 +3169,9 @@
    "sic": "5812H",
    "sic_description": "RESTAURANT - PIZZA",
    "sqft": 3094,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "0132640000004": [
@@ -2652,7 +3182,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 1000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0717236",
@@ -2661,7 +3193,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 16533,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2003919",
@@ -2670,7 +3204,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 4500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2009020",
@@ -2679,7 +3215,9 @@
    "sic": "8111",
    "sic_description": "ATTORNEYS, LEGAL SERVICES",
    "sqft": 100,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2015597",
@@ -2688,7 +3226,9 @@
    "sic": "8939A",
    "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
    "sqft": 320,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0352124",
@@ -2697,7 +3237,9 @@
    "sic": "8939C",
    "sic_description": "OFFICE - GENERAL 2500-4999 SQ FT",
    "sqft": 4790,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   }
  ],
  "0132640000008": [
@@ -2708,7 +3250,9 @@
    "sic": "5947",
    "sic_description": "GIFT/NOVELTY STORES",
    "sqft": 800,
-   "match": "approximate"
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "0132650000001": [
@@ -2719,7 +3263,9 @@
    "sic": "5712",
    "sic_description": "FURNITURE",
    "sqft": 132500,
-   "match": "exact"
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
   }
  ],
  "1236410000001": [
@@ -2730,7 +3276,9 @@
    "sic": "8939D",
    "sic_description": "OFFICE - GENERAL 5000-9999 SQ FT",
    "sqft": 5980,
-   "match": "exact"
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "0698713",
@@ -2739,7 +3287,9 @@
    "sic": "8299",
    "sic_description": "SCHOOL - EDUCATIONAL NEC",
    "sqft": 10000,
-   "match": "exact"
+   "match": "exact",
+   "category": "School",
+   "ranking": 1
   }
  ],
  "1256130010001": [
@@ -2750,7 +3300,9 @@
    "sic": "5812E",
    "sic_description": "RESTAURANT - THEME",
    "sqft": 3000,
-   "match": "exact"
+   "match": "exact",
+   "category": "Restaurant",
+   "ranking": 1
   }
  ],
  "1387230020001": [
@@ -2761,7 +3313,9 @@
    "sic": "0005",
    "sic_description": "M&E &/OR F&F ONLY",
    "sqft": null,
-   "match": "exact"
+   "match": "exact",
+   "category": "Equipment only",
+   "ranking": null
   },
   {
    "account": "2322853",
@@ -2770,7 +3324,9 @@
    "sic": "5411",
    "sic_description": "SUPERMARKET - GROCERY STORE",
    "sqft": 44682,
-   "match": "exact"
+   "match": "exact",
+   "category": "Grocery store",
+   "ranking": 1
   }
  ]
 }

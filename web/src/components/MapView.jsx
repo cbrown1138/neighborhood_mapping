@@ -11,12 +11,18 @@ import {
   dataUrls,
 } from '../config'
 
+const color = Object.fromEntries(RANKINGS.map((r) => [r.key, r.color]))
+
+// Score runs from -1 (all floor area negative) to +1 (all positive); mixed parcels get a blend.
 const rankingColor = [
-  'match',
-  ['get', 'ranking'],
-  ...RANKINGS.flatMap((r) => [r.key, r.color]),
+  'case',
+  ['has', 'score'],
+  ['interpolate', ['linear'], ['get', 'score'], -1, color.negative, 0, color.neutral, 1, color.positive],
   UNRANKED_COLOR,
 ]
+
+const RANK_LABEL = { 1: 'Positive', 0: 'Neutral', '-1': 'Negative' }
+const formatScore = (s) => (s > 0 ? `+${s.toFixed(2)}` : s.toFixed(2))
 
 // Parcels without a ranking are always shown; ranked ones follow the legend toggles.
 const parcelFilter = (visible) => [
@@ -48,8 +54,18 @@ function businessList(businesses) {
     name.textContent = b.name
     const meta = document.createElement('span')
     meta.className = 'popup__biz-meta'
-    meta.textContent = [titleCase(b.sic_description), b.address].filter(Boolean).join(' · ')
-    li.append(name, meta)
+    meta.textContent = [titleCase(b.sic_description), b.address, b.sqft && `${b.sqft.toLocaleString()} sq ft`]
+      .filter(Boolean)
+      .join(' · ')
+    const rank = document.createElement('span')
+    rank.className = 'popup__biz-rank'
+    if (b.ranking == null) {
+      rank.textContent = `${b.category} · not scored`
+    } else {
+      rank.textContent = `${b.category} · ${RANK_LABEL[b.ranking]} (${b.ranking > 0 ? '+' : ''}${b.ranking})`
+      rank.style.borderLeftColor = color[RANK_LABEL[b.ranking].toLowerCase()]
+    }
+    li.append(name, meta, rank)
     if (b.match === 'approximate') {
       const note = document.createElement('span')
       note.className = 'popup__biz-note'
@@ -72,8 +88,15 @@ function popupContent(p, businesses) {
     ['Address', p.address || '—'],
     ['HCAD account', p.id],
     ['Segment', `${p.segment}: ${SEGMENTS[p.segment] ?? ''}`],
-    ['Ranking', p.ranking ? p.ranking[0].toUpperCase() + p.ranking.slice(1) : 'Not ranked yet'],
+    [
+      'Ranking',
+      p.ranking
+        ? `${p.ranking[0].toUpperCase() + p.ranking.slice(1)} (${formatScore(p.score)})`
+        : 'Not ranked (no business found)',
+    ],
   ]
+  if (p.ranking && !businesses.length) rows.push(['Basis', 'Residential parcel'])
+  else if (businesses.length > 1) rows.push(['Basis', 'Weighted by each business’s floor area'])
   if (p.stacked) rows.push(['Note', 'Stacked parcel (shares a footprint, e.g. condo)'])
   const dl = document.createElement('dl')
   for (const [k, v] of rows) {

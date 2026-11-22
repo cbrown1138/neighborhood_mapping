@@ -45,6 +45,18 @@ To rebuild them from the repo root:
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 .venv/bin/python scripts/build_corridor_parcels.py --year 2024
 .venv/bin/python scripts/build_corridor_businesses.py --year 2024
+.venv/bin/python scripts/rank_corridor_parcels.py --year 2024
 ```
+
+### Rankings
+
+`scripts/rank_corridor_parcels.py` grades every parcel and adds `score` (−1 to +1), `ranking` (`positive`, `neutral`, `negative`) and `state_class` to the parcels file, and `category` and `ranking` to each business.
+
+- Each business is ranked by its HCAD SIC code using `../data/reference/crosswalk.csv`: **+1** positive, **0** neutral (offices, trades), **−1** negative, blank = left out. `../data/reference/business-overrides.csv` holds per-business exceptions (Shake Shack is a fast-food chain without a drive-thru, so +1).
+- A parcel's score is the floor-area-weighted mean of its businesses' rankings. A business with no square footage on file gets the median (2,000 sq ft).
+- Parcels with no business are neutral (0) if residential (HCAD state class A, B, O or Z), otherwise unranked.
+- The map colors parcels on a scale from orange (−1) through gray (0) to blue (+1).
+
+When a new SIC code shows up (another year, a wider area), the script stops and lists the codes to add to the crosswalk.
 
 Parcels have no `ranking` yet and draw in light gray. Once a `ranking` field (`positive`, `negative` or `neutral`) is added, they pick up the legend colors and the toggles filter them. To add another year, add it to `PARCELS` in the script and to `YEARS` in `src/config.js`.
