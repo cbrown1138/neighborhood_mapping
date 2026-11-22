@@ -1,0 +1,1644 @@
+{
+ "0041380000004": [
+  {
+   "account": "2236237",
+   "name": "GRAY & PAPE INC",
+   "address": "110 AVONDALE ST",
+   "sic": "7389",
+   "sic_description": "BUSINESS SERVICES - MISC",
+   "sqft": 3948,
+   "match": "exact"
+  }
+ ],
+ "0041390000010": [
+  {
+   "account": "2015734",
+   "name": "LAW OFFICE OF MARCOS & ASSOCIATES",
+   "address": "228 WESTHEIMER RD",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 1100,
+   "match": "exact"
+  }
+ ],
+ "0041390000014": [
+  {
+   "account": "0048231",
+   "name": "SCOTT-DAY PAINT & SUPPLY COMPANY INC",
+   "address": "216 WESTHEIMER RD",
+   "sic": "5231",
+   "sic_description": "PAINT STORES",
+   "sqft": 4606,
+   "match": "exact"
+  }
+ ],
+ "0041390000015": [
+  {
+   "account": "2391065",
+   "name": "TRES",
+   "address": "212 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 1936,
+   "match": "exact"
+  }
+ ],
+ "0041400000004": [
+  {
+   "account": "2319428",
+   "name": "JEREMY HENRY-STATE FARM INSURANCE",
+   "address": "308 AVONDALE ST",
+   "sic": "6411B",
+   "sic_description": "INSURANCE 1000-2499 SQ FT",
+   "sqft": 1050,
+   "match": "exact"
+  }
+ ],
+ "0041400000008": [
+  {
+   "account": "0056892",
+   "name": "BIG INTERTAINMENT INC",
+   "address": "300 WESTHEIMER RD",
+   "sic": "5813D",
+   "sic_description": "DRINKING PLACES - NIGHT CLUB",
+   "sqft": 8679,
+   "match": "approximate"
+  }
+ ],
+ "0041410000018": [
+  {
+   "account": "2303390",
+   "name": "ARDEN'S PICTURE FRAMING",
+   "address": "239 WESTHEIMER RD",
+   "sic": "5999D",
+   "sic_description": "FRAME & PICTURE SHOPS",
+   "sqft": 2400,
+   "match": "exact"
+  }
+ ],
+ "0041410000023": [
+  {
+   "account": "0935141",
+   "name": "MIDTOWN DENTISTRY",
+   "address": "315 WESTHEIMER RD",
+   "sic": "8021",
+   "sic_description": "DENTIST",
+   "sqft": 2948,
+   "match": "exact"
+  }
+ ],
+ "0102490000024": [
+  {
+   "account": "2058943",
+   "name": "ASHLEY PUTMAN DESIGN",
+   "address": "5 COURTLANDT PL",
+   "sic": "8939A",
+   "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
+   "sqft": 600,
+   "match": "exact"
+  }
+ ],
+ "0132390000003": [
+  {
+   "account": "2254501",
+   "name": "VERDE CO2",
+   "address": "3000 SMITH ST",
+   "sic": "8939B",
+   "sic_description": "OFFICE - GENERAL 1000-2499 SQ FT",
+   "sqft": 1122,
+   "match": "exact"
+  }
+ ],
+ "0132390000012": [
+  {
+   "account": "2149255",
+   "name": "EYEFUL ART MURAL AND DESIGNS",
+   "address": "502 ANITA ST",
+   "sic": "8939E",
+   "sic_description": "BUSINESS IN RESIDENCE",
+   "sqft": 150,
+   "match": "exact"
+  }
+ ],
+ "0132420000003": [
+  {
+   "account": "0049786",
+   "name": "BRENNANS OF HOUSTON INC",
+   "address": "3300 SMITH ST",
+   "sic": "5812F",
+   "sic_description": "RESTAURANT - FINE DINING",
+   "sqft": 20500,
+   "match": "exact"
+  }
+ ],
+ "0132590000003": [
+  {
+   "account": "0719033",
+   "name": "HIGH FASHION FABRIC CENTER",
+   "address": "3101 LOUISIANA ST",
+   "sic": "5949",
+   "sic_description": "FABRIC STORES",
+   "sqft": 15479,
+   "match": "exact"
+  }
+ ],
+ "0132600010001": [
+  {
+   "account": "2278142",
+   "name": "JINYA RAMEN BAR",
+   "address": "3201 LOUISIANA ST",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 2450,
+   "match": "exact"
+  }
+ ],
+ "0132640000004": [
+  {
+   "account": "2003919",
+   "name": "SCHECHTER, MCELWEE & SHATTER LLP",
+   "address": "3200 TRAVIS ST",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 4500,
+   "match": "exact"
+  },
+  {
+   "account": "2015597",
+   "name": "TEHUACANA INVESTMENTS INC",
+   "address": "3200 TRAVIS ST",
+   "sic": "8939A",
+   "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
+   "sqft": 320,
+   "match": "exact"
+  }
+ ],
+ "0132640000006": [
+  {
+   "account": "2397838",
+   "name": "ALL THE FEELS",
+   "address": "3223 MILAM ST",
+   "sic": "5947",
+   "sic_description": "GIFT/NOVELTY STORES",
+   "sqft": 800,
+   "match": "approximate"
+  }
+ ],
+ "0132650000001": [
+  {
+   "account": "2007344",
+   "name": "HIGH FASHION HOME",
+   "address": "3100 TRAVIS ST",
+   "sic": "5712",
+   "sic_description": "FURNITURE",
+   "sqft": 132500,
+   "match": "exact"
+  }
+ ],
+ "0180010000001": [
+  {
+   "account": "2158948",
+   "name": "ESTATE WATCH & JEWELRY BUYERS INC",
+   "address": "1330 WESTHEIMER RD",
+   "sic": "5094",
+   "sic_description": "JEWELRY",
+   "sqft": 750,
+   "match": "exact"
+  }
+ ],
+ "0180020000001": [
+  {
+   "account": "0663860",
+   "name": "SLICK WILLIES FAMILY POOL HALL",
+   "address": "1200 WESTHEIMER RD",
+   "sic": "7999D",
+   "sic_description": "POOL HALLS",
+   "sqft": 8651,
+   "match": "exact"
+  }
+ ],
+ "0180020000003": [
+  {
+   "account": "2393091",
+   "name": "AURACLE: WORLD OF CRYSTALS",
+   "address": "1230 WESTHEIMER RD",
+   "sic": "5947",
+   "sic_description": "GIFT/NOVELTY STORES",
+   "sqft": 1143,
+   "match": "approximate"
+  },
+  {
+   "account": "2393067",
+   "name": "NIDDA THAI CUISINE",
+   "address": "1226 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 2245,
+   "match": "approximate"
+  },
+  {
+   "account": "2081621",
+   "name": "SAFEWAY MEDICAL SUPPLY",
+   "address": "1212 WESTHEIMER RD",
+   "sic": "5999P",
+   "sic_description": "MED EQUIP HOME CARE PRODUCT",
+   "sqft": 4100,
+   "match": "exact"
+  },
+  {
+   "account": "2393050",
+   "name": "VOODOO DOUGHNUT",
+   "address": "1214 WESTHEIMER RD",
+   "sic": "5461A",
+   "sic_description": "DONUTS",
+   "sqft": 3000,
+   "match": "approximate"
+  }
+ ],
+ "0180020010001": [
+  {
+   "account": "2319210",
+   "name": "THE LEGACY CLINIC",
+   "address": "1415 CALIFORNIA ST",
+   "sic": "6732",
+   "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
+   "sqft": 40000,
+   "match": "exact"
+  }
+ ],
+ "0180470010005": [
+  {
+   "account": "2330071",
+   "name": "CUTLOOSE HAIR",
+   "address": "1711 WESTHEIMER RD",
+   "sic": "7231",
+   "sic_description": "BEAUTY, HAIR STYLING SALON",
+   "sqft": 900,
+   "match": "exact"
+  }
+ ],
+ "0180470010007": [
+  {
+   "account": "0577816",
+   "name": "BRASIL",
+   "address": "2604 DUNLAVY ST",
+   "sic": "5812M",
+   "sic_description": "RESTAURANT - COFFEE SHOP",
+   "sqft": 3000,
+   "match": "exact"
+  }
+ ],
+ "0180470010009": [
+  {
+   "account": "2300914",
+   "name": "AESOP MONTROSE",
+   "address": "1665 WESTHEIMER RD",
+   "sic": "5999C",
+   "sic_description": "COSMETICS",
+   "sqft": 2600,
+   "match": "exact"
+  },
+  {
+   "account": "2045809",
+   "name": "DUO",
+   "address": "1665 WESTHEIMER RD",
+   "sic": "5621",
+   "sic_description": "CLOTHING WOMENS",
+   "sqft": 5000,
+   "match": "exact"
+  }
+ ],
+ "0180470010011": [
+  {
+   "account": "2277243",
+   "name": "PAVEMENT",
+   "address": "1657 WESTHEIMER RD",
+   "sic": "5932B",
+   "sic_description": "CLOTHING - USED",
+   "sqft": 8000,
+   "match": "exact"
+  }
+ ],
+ "0180470010015": [
+  {
+   "account": "2319062",
+   "name": "EMERSON ROSE MONTROSE",
+   "address": "1637 WESTHEIMER RD",
+   "sic": "5621",
+   "sic_description": "CLOTHING WOMENS",
+   "sqft": 2400,
+   "match": "exact"
+  }
+ ],
+ "0180470010016": [
+  {
+   "account": "2319068",
+   "name": "LO-FI VINTAGE",
+   "address": "1629 WESTHEIMER RD",
+   "sic": "5932B",
+   "sic_description": "CLOTHING - USED",
+   "sqft": 1900,
+   "match": "exact"
+  }
+ ],
+ "0180470010019": [
+  {
+   "account": "2214644",
+   "name": "D&S WASHATERIA #3",
+   "address": "1613 WESTHEIMER RD",
+   "sic": "7215",
+   "sic_description": "WASHATERIAS",
+   "sqft": 2600,
+   "match": "approximate"
+  },
+  {
+   "account": "0793730",
+   "name": "STAR TAILOR & ALTERATIONS",
+   "address": "1611 WESTHEIMER RD",
+   "sic": "7219",
+   "sic_description": "ALTERATIONS & TAILOR SERVICE",
+   "sqft": 600,
+   "match": "approximate"
+  },
+  {
+   "account": "2392811",
+   "name": "WILD MONTROSE",
+   "address": "1609 WESTHEIMER RD",
+   "sic": "5812M",
+   "sic_description": "RESTAURANT - COFFEE SHOP",
+   "sqft": 2400,
+   "match": "exact"
+  }
+ ],
+ "0180470010020": [
+  {
+   "account": "2393166",
+   "name": "MOM & POP SMOKE SHOP MONTROSE",
+   "address": "1621 WESTHEIMER RD",
+   "sic": "5993A",
+   "sic_description": "VAPOR / E CIG STORE",
+   "sqft": 1500,
+   "match": "approximate"
+  },
+  {
+   "account": "2302054",
+   "name": "URBAN VAPES",
+   "address": "1623 WESTHEIMER RD",
+   "sic": "5993A",
+   "sic_description": "VAPOR / E CIG STORE",
+   "sqft": 400,
+   "match": "approximate"
+  }
+ ],
+ "0180470010024": [
+  {
+   "account": "1051286",
+   "name": "LEOPARD LOUNGE CLOTHING EXCHANGE",
+   "address": "1639 WESTHEIMER RD",
+   "sic": "5932B",
+   "sic_description": "CLOTHING - USED",
+   "sqft": 3600,
+   "match": "exact"
+  }
+ ],
+ "0180480000001": [
+  {
+   "account": "2240732",
+   "name": "LA GRANGE",
+   "address": "2517 RALPH ST",
+   "sic": "5813F",
+   "sic_description": "DRINKING PLACES - PUBS/TAVERNS",
+   "sqft": 4700,
+   "match": "approximate"
+  }
+ ],
+ "0180480000005": [
+  {
+   "account": "2058151",
+   "name": "CENTRAL HOUSTON ANIMAL HOSPITAL",
+   "address": "1638 WESTHEIMER RD",
+   "sic": "0742",
+   "sic_description": "VETERINARIANS - PETS",
+   "sqft": 4600,
+   "match": "exact"
+  }
+ ],
+ "0180500000006": [
+  {
+   "account": "2149260",
+   "name": "AGORA",
+   "address": "1712 WESTHEIMER RD",
+   "sic": "5812S",
+   "sic_description": "RESTAURANT - GOURMET COFFEE",
+   "sqft": 2500,
+   "match": "exact"
+  }
+ ],
+ "0180500000011": [
+  {
+   "account": "0434600",
+   "name": "EUROSTONE MARBLE",
+   "address": "2502 DUNLAVY ST",
+   "sic": "5713",
+   "sic_description": "FLOOR COVERING - CARPET TILE WOOD",
+   "sqft": 4000,
+   "match": "exact"
+  }
+ ],
+ "0180510000003": [
+  {
+   "account": "2391580",
+   "name": "THE PARK AIRBNB HOTEL",
+   "address": "2510 PARK ST",
+   "sic": "7011A",
+   "sic_description": "MOTEL",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0261310000005": [
+  {
+   "account": "2122051",
+   "name": "POSCOL VINOTECA E SALUMERIA",
+   "address": "608 WESTHEIMER RD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 2400,
+   "match": "exact"
+  }
+ ],
+ "0261310000007": [
+  {
+   "account": "2318825",
+   "name": "ASSASSIN TATTOO HOUSTON",
+   "address": "604 WESTHEIMER RD",
+   "sic": "7299H",
+   "sic_description": "TATTOO SHOPS",
+   "sqft": 2716,
+   "match": "exact"
+  }
+ ],
+ "0261310000009": [
+  {
+   "account": "0881102",
+   "name": "KATZ'S DELI",
+   "address": "616 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 7890,
+   "match": "exact"
+  }
+ ],
+ "0261320000011": [
+  {
+   "account": "1051319",
+   "name": "THE CAT DOCTOR",
+   "address": "534 WESTHEIMER RD",
+   "sic": "0742",
+   "sic_description": "VETERINARIANS - PETS",
+   "sqft": 2000,
+   "match": "exact"
+  }
+ ],
+ "0261320000018": [
+  {
+   "account": "0917415",
+   "name": "OSAKA JAPANESE RESTAURANT",
+   "address": "500 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 3178,
+   "match": "exact"
+  }
+ ],
+ "0261330000011": [
+  {
+   "account": "0972224",
+   "name": "CAIN BUCHE & LACROIX PC",
+   "address": "416 WESTHEIMER RD",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 2000,
+   "match": "exact"
+  },
+  {
+   "account": "0948272",
+   "name": "RODERICK O GIBSON,ATTY",
+   "address": "416 WESTHEIMER RD",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 240,
+   "match": "exact"
+  }
+ ],
+ "0261330000012": [
+  {
+   "account": "2249463",
+   "name": "THE WONDERFUL LOVE BUZZ",
+   "address": "408 WESTHEIMER RD",
+   "sic": "5813A",
+   "sic_description": "DRINKING PLACES - BEER/WINE",
+   "sqft": 2000,
+   "match": "exact"
+  }
+ ],
+ "0261330000014": [
+  {
+   "account": "0644161",
+   "name": "ALTERNATIVE HEALTH & WELLNESS CENTER",
+   "address": "404 WESTHEIMER RD",
+   "sic": "8041",
+   "sic_description": "DOCTOR - CHIROPRACTOR",
+   "sqft": 2634,
+   "match": "exact"
+  }
+ ],
+ "0261340000001": [
+  {
+   "account": "2391021",
+   "name": "KORNY VIBES",
+   "address": "403 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 1994,
+   "match": "exact"
+  }
+ ],
+ "0261340000003": [
+  {
+   "account": "0832795",
+   "name": "AVANTGARDEN",
+   "address": "411 WESTHEIMER RD",
+   "sic": "5813A",
+   "sic_description": "DRINKING PLACES - BEER/WINE",
+   "sqft": 620,
+   "match": "exact"
+  }
+ ],
+ "0261350000014": [
+  {
+   "account": "0995051",
+   "name": "HALL LAW FIRM",
+   "address": "530 LOVETT BLVD",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 8810,
+   "match": "exact"
+  }
+ ],
+ "0261520000002": [
+  {
+   "account": "0822490",
+   "name": "THE WOMENS HOME",
+   "address": "811 WESTHEIMER RD",
+   "sic": "6732",
+   "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
+   "sqft": 22581,
+   "match": "exact"
+  }
+ ],
+ "0261520000007": [
+  {
+   "account": "0836324",
+   "name": "SMOOTHIE KING",
+   "address": "913 WESTHEIMER RD",
+   "sic": "5812T",
+   "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
+   "sqft": 970,
+   "match": "exact"
+  }
+ ],
+ "0261520000010": [
+  {
+   "account": "2419783",
+   "name": "HCA HOUSTON MONTROSE FSED",
+   "address": "3209 MONTROSE BLVD",
+   "sic": "8011B",
+   "sic_description": "DOCTOR - CLINICS",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0261520000017": [
+  {
+   "account": "2355300",
+   "name": "900 LOVETT LTD",
+   "address": "900 LOVETT BLVD",
+   "sic": "8939C",
+   "sic_description": "OFFICE - GENERAL 2500-4999 SQ FT",
+   "sqft": 3000,
+   "match": "exact"
+  },
+  {
+   "account": "0354458",
+   "name": "CENTER FOR PSYCHOANALYTIC STUDIES",
+   "address": "900 LOVETT BLVD",
+   "sic": "8211E",
+   "sic_description": "SCHOOL - NON-PROFIT",
+   "sqft": 812,
+   "match": "exact"
+  },
+  {
+   "account": "2319244",
+   "name": "ETHOS BEHAVIORAL HEALTH",
+   "address": "900 LOVETT BLVD",
+   "sic": "8011A",
+   "sic_description": "DOCTOR - PSYCHIATRIST",
+   "sqft": 1800,
+   "match": "exact"
+  }
+ ],
+ "0261520000019": [
+  {
+   "account": "0802017",
+   "name": "TOTAL HEALTH SERVICES LLC",
+   "address": "808 LOVETT BLVD",
+   "sic": "8099",
+   "sic_description": "HEALTH & ALLIED SERVICES",
+   "sqft": 11037,
+   "match": "exact"
+  }
+ ],
+ "0261520000025": [
+  {
+   "account": "0074939",
+   "name": "COTTAGE THRIFT SHOP",
+   "address": "607 WESTHEIMER RD",
+   "sic": "6732",
+   "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
+   "sqft": 9624,
+   "match": "exact"
+  }
+ ],
+ "0261520000029": [
+  {
+   "account": "2321548",
+   "name": "WALGREEN CO #21239-S",
+   "address": "3217 MONTROSE BLVD",
+   "sic": "5912",
+   "sic_description": "DRUG STORE",
+   "sqft": 8280,
+   "match": "exact"
+  }
+ ],
+ "0261740000001": [
+  {
+   "account": "2319070",
+   "name": "ADAM & EVE",
+   "address": "1111 WESTHEIMER RD",
+   "sic": "5947D",
+   "sic_description": "LINGERIE APPAREL AND NOVELTIES",
+   "sqft": 4030,
+   "match": "exact"
+  }
+ ],
+ "0261740000006": [
+  {
+   "account": "2365736",
+   "name": "ACME OYSTER HOUSE",
+   "address": "1201 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 6749,
+   "match": "exact"
+  }
+ ],
+ "0261740000010": [
+  {
+   "account": "0465613",
+   "name": "COVENANT HOUSE TEXAS",
+   "address": "1110 LOVETT BLVD",
+   "sic": "6732",
+   "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
+   "sqft": 7563,
+   "match": "exact"
+  }
+ ],
+ "0261740000013": [
+  {
+   "account": "2382841",
+   "name": "KUNG FU TEA",
+   "address": "3224 YOAKUM BLVD",
+   "sic": "5812T",
+   "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
+   "sqft": 1993,
+   "match": "approximate"
+  }
+ ],
+ "0261950000001": [
+  {
+   "account": "2010685",
+   "name": "LIGHT BULBS UNLIMITED",
+   "address": "1203 WESTHEIMER RD",
+   "sic": "5719F",
+   "sic_description": "LIGHTING FIXTURES",
+   "sqft": 4200,
+   "match": "exact"
+  }
+ ],
+ "0261950000003": [
+  {
+   "account": "2421824",
+   "name": "PIZZA HUT #27146",
+   "address": "1225 WESTHEIMER RD",
+   "sic": "5812H",
+   "sic_description": "RESTAURANT - PIZZA",
+   "sqft": 1355,
+   "match": "exact"
+  }
+ ],
+ "0261970000002": [
+  {
+   "account": "2318820",
+   "name": "SWEETGREEN MONTROSE",
+   "address": "1303 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 3353,
+   "match": "exact"
+  }
+ ],
+ "0262060000001": [
+  {
+   "account": "2318650",
+   "name": "OUT OF THE CLOSET HOUSTON",
+   "address": "1435 WESTHEIMER RD",
+   "sic": "5932F",
+   "sic_description": "RESALE SHOP",
+   "sqft": 8600,
+   "match": "exact"
+  }
+ ],
+ "0262060000003": [
+  {
+   "account": "2203012",
+   "name": "CLOUD 9 NOVELTIES",
+   "address": "1431 WESTHEIMER RD",
+   "sic": "5993",
+   "sic_description": "TOBACCO & PIPE SHOP",
+   "sqft": 1300,
+   "match": "exact"
+  }
+ ],
+ "0262060000011": [
+  {
+   "account": "0403892",
+   "name": "CREATIVE NEON",
+   "address": "3304 YUPON ST",
+   "sic": "7389G",
+   "sic_description": "SIGN PAINTING",
+   "sqft": 1000,
+   "match": "exact"
+  }
+ ],
+ "0262060000018": [
+  {
+   "account": "2423667",
+   "name": "HOLLY NAILS",
+   "address": "1407 WESTHEIMER RD",
+   "sic": "7299E",
+   "sic_description": "NAIL SALONS",
+   "sqft": 800,
+   "match": "approximate"
+  },
+  {
+   "account": "0823169",
+   "name": "SCORPION STUDIOS INC",
+   "address": "1401 WESTHEIMER RD",
+   "sic": "7299H",
+   "sic_description": "TATTOO SHOPS",
+   "sqft": 980,
+   "match": "approximate"
+  }
+ ],
+ "0262060000029": [
+  {
+   "account": "0692270",
+   "name": "NEARTOWN ASSOCIATION - FIREHOUSE COMMUNITY CENTER",
+   "address": "1413 WESTHEIMER RD",
+   "sic": "9199L",
+   "sic_description": "GOVERNMENT - LOCAL",
+   "sqft": 2400,
+   "match": "exact"
+  }
+ ],
+ "0291610000004": [
+  {
+   "account": "0712775",
+   "name": "B J OLDIES ANTIQUE INC",
+   "address": "1726 WESTHEIMER RD",
+   "sic": "5932A",
+   "sic_description": "ANTIQUE SHOP",
+   "sqft": 400,
+   "match": "approximate"
+  },
+  {
+   "account": "0698321",
+   "name": "EMPIRE CAFE",
+   "address": "1732 WESTHEIMER RD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 3000,
+   "match": "approximate"
+  }
+ ],
+ "0291620000004": [
+  {
+   "account": "0645909",
+   "name": "BRAVO KEY & LOCK",
+   "address": "1756 WESTHEIMER RD",
+   "sic": "7699D",
+   "sic_description": "LOCKSMITH & KEY",
+   "sqft": 610,
+   "match": "exact"
+  },
+  {
+   "account": "2268442",
+   "name": "EAGLE EXPRESS DRY CLEANERS",
+   "address": "1756 WESTHEIMER RD",
+   "sic": "7212",
+   "sic_description": "DRY CLEANER - PICKUP STATION",
+   "sqft": 700,
+   "match": "exact"
+  }
+ ],
+ "0291630000004": [
+  {
+   "account": "2149672",
+   "name": "DEFINE BODY & MIND",
+   "address": "2515 MORSE ST",
+   "sic": "7991",
+   "sic_description": "CLUBS - PHYSICAL FITNESS GYM",
+   "sqft": 2500,
+   "match": "exact"
+  }
+ ],
+ "0291640000004": [
+  {
+   "account": "0041317",
+   "name": "SOUTHLAND HARDWARE WESTHEIMER INC",
+   "address": "1822 WESTHEIMER RD",
+   "sic": "5251",
+   "sic_description": "HARDWARE STORES",
+   "sqft": 13790,
+   "match": "exact"
+  }
+ ],
+ "0291720070011": [
+  {
+   "account": "2159520",
+   "name": "ESTILO SALON AND SPA",
+   "address": "2521 HAZARD ST",
+   "sic": "7231",
+   "sic_description": "BEAUTY, HAIR STYLING SALON",
+   "sqft": 1520,
+   "match": "exact"
+  }
+ ],
+ "0291720070012": [
+  {
+   "account": "2324205",
+   "name": "IMPERIAL VINTAGE CLOTHING",
+   "address": "1840 WESTHEIMER RD",
+   "sic": "5932A",
+   "sic_description": "ANTIQUE SHOP",
+   "sqft": 1500,
+   "match": "exact"
+  },
+  {
+   "account": "2381132",
+   "name": "TRUSTED KICKS",
+   "address": "1844 WESTHEIMER RD",
+   "sic": "5661",
+   "sic_description": "CLOTHING SHOES - FAMILY",
+   "sqft": 1200,
+   "match": "approximate"
+  }
+ ],
+ "0291720080013": [
+  {
+   "account": "0832990",
+   "name": "PAULIE'S",
+   "address": "1834 WESTHEIMER RD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 2750,
+   "match": "approximate"
+  }
+ ],
+ "0291720120001": [
+  {
+   "account": "2221793",
+   "name": "RAISING CANE'S #153",
+   "address": "1902 WESTHEIMER RD",
+   "sic": "5812C",
+   "sic_description": "RESTAURANT - FAST FOOD CHAINS",
+   "sqft": 3591,
+   "match": "exact"
+  }
+ ],
+ "0291720190001": [
+  {
+   "account": "2301164",
+   "name": "VIBRANT",
+   "address": "1931 FAIRVIEW ST",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0370290000019": [
+  {
+   "account": "2157096",
+   "name": "THE LAW OFFICE OF STUART BERGER PLLC",
+   "address": "416 HAWTHORNE ST",
+   "sic": "8939E",
+   "sic_description": "BUSINESS IN RESIDENCE",
+   "sqft": 200,
+   "match": "exact"
+  }
+ ],
+ "0382360000001": [
+  {
+   "account": "0711549",
+   "name": "CATBIRDS",
+   "address": "1336 WESTHEIMER RD",
+   "sic": "5813A",
+   "sic_description": "DRINKING PLACES - BEER/WINE",
+   "sqft": 1400,
+   "match": "approximate"
+  }
+ ],
+ "0382450000001": [
+  {
+   "account": "2143947",
+   "name": "ANVIL BAR & REFUGE",
+   "address": "1424 WESTHEIMER RD",
+   "sic": "5813F",
+   "sic_description": "DRINKING PLACES - PUBS/TAVERNS",
+   "sqft": 4000,
+   "match": "exact"
+  }
+ ],
+ "0382450000003": [
+  {
+   "account": "0297430",
+   "name": "FANTASY",
+   "address": "1412 WESTHEIMER RD",
+   "sic": "5947",
+   "sic_description": "GIFT/NOVELTY STORES",
+   "sqft": 1823,
+   "match": "exact"
+  }
+ ],
+ "0382450000012": [
+  {
+   "account": "0997837",
+   "name": "MARSHALL MAXWELL ENTERTAINMENT AGENCY",
+   "address": "1621 CALIFORNIA ST",
+   "sic": "8939E",
+   "sic_description": "BUSINESS IN RESIDENCE",
+   "sqft": 320,
+   "match": "exact"
+  }
+ ],
+ "0382460000006": [
+  {
+   "account": "0815383",
+   "name": "DAMARCO",
+   "address": "1520 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 2000,
+   "match": "exact"
+  }
+ ],
+ "0382460000013": [
+  {
+   "account": "2391715",
+   "name": "CUTTHROAT BARBERS MONTROSE",
+   "address": "1508 WESTHEIMER RD",
+   "sic": "7241",
+   "sic_description": "BARBER SHOPS",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0382530000003": [
+  {
+   "account": "0823171",
+   "name": "TEXAS TATTOO EMPORTUM INC",
+   "address": "1540 WESTHEIMER RD",
+   "sic": "7299H",
+   "sic_description": "TATTOO SHOPS",
+   "sqft": 1608,
+   "match": "exact"
+  }
+ ],
+ "0442550000020": [
+  {
+   "account": "2159221",
+   "name": "GOODWILL RIVER OAKS STORE",
+   "address": "2030 WESTHEIMER RD",
+   "sic": "6732",
+   "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0442550000046": [
+  {
+   "account": "2157535",
+   "name": "COUTURE BLOWOUT INC.",
+   "address": "2419 S SHEPHERD DR",
+   "sic": "5632",
+   "sic_description": "CLOTHING WOMENS ACCESSORY",
+   "sqft": 1000,
+   "match": "exact"
+  }
+ ],
+ "0442550000055": [
+  {
+   "account": "2157531",
+   "name": "TORCHY'S TACOS",
+   "address": "2411 S SHEPHERD DR",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 3200,
+   "match": "exact"
+  }
+ ],
+ "0442600000005": [
+  {
+   "account": "0593206",
+   "name": "KOLACHE FACTORY INC #5",
+   "address": "2045 WESTHEIMER RD",
+   "sic": "5461A",
+   "sic_description": "DONUTS",
+   "sqft": 1035,
+   "match": "approximate"
+  }
+ ],
+ "0510710000004": [
+  {
+   "account": "2197109",
+   "name": "BLACKSMITH COFFEE SHOP",
+   "address": "1018 WESTHEIMER RD",
+   "sic": "5812M",
+   "sic_description": "RESTAURANT - COFFEE SHOP",
+   "sqft": 1350,
+   "match": "exact"
+  }
+ ],
+ "0510720000001": [
+  {
+   "account": "2047562",
+   "name": "ALADDIN MEDITERRANEAN CUISINE",
+   "address": "912 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 2280,
+   "match": "exact"
+  }
+ ],
+ "0510720000006": [
+  {
+   "account": "0332860",
+   "name": "CIRCLE K STORES INC",
+   "address": "926 WESTHEIMER RD",
+   "sic": "5411E",
+   "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
+   "sqft": 2400,
+   "match": "exact"
+  }
+ ],
+ "0510720000009": [
+  {
+   "account": "2236632",
+   "name": "THE BURGER JOINT",
+   "address": "2703 MONTROSE BLVD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 1000,
+   "match": "exact"
+  }
+ ],
+ "0520670620001": [
+  {
+   "account": "0046137",
+   "name": "BILLIE JEANS HAIR DESIGN",
+   "address": "2403 S SHEPHERD DR",
+   "sic": "7231",
+   "sic_description": "BEAUTY, HAIR STYLING SALON",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0520670620002": [
+  {
+   "account": "0549424",
+   "name": "HOUSTON ACUPUNCTURE & HERB CLINIC, PLLC",
+   "address": "2405 S SHEPHERD DR",
+   "sic": "8049A",
+   "sic_description": "ACUPUNCTURIST",
+   "sqft": 1300,
+   "match": "exact"
+  }
+ ],
+ "0520670630001": [
+  {
+   "account": "0733254",
+   "name": "DAVID HICKS PLUMBING CO INC",
+   "address": "2023 FAIRVIEW AVE",
+   "sic": "1711",
+   "sic_description": "CONTRACTOR - PLUMBING",
+   "sqft": 800,
+   "match": "approximate"
+  }
+ ],
+ "0522290000002": [
+  {
+   "account": "2045782",
+   "name": "713 TATTOO PARLOUR",
+   "address": "1533 WESTHEIMER RD",
+   "sic": "7299H",
+   "sic_description": "TATTOO SHOPS",
+   "sqft": 1200,
+   "match": "exact"
+  }
+ ],
+ "0522290000003": [
+  {
+   "account": "0840667",
+   "name": "BAMBOLINO'S ITALIAN CAFE",
+   "address": "1525 WESTHEIMER RD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 1600,
+   "match": "exact"
+  }
+ ],
+ "0522290000007": [
+  {
+   "account": "2248974",
+   "name": "PISTOLERO'S TEQUILA & TACO BAR",
+   "address": "1517 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 2491,
+   "match": "approximate"
+  }
+ ],
+ "0522300000021": [
+  {
+   "account": "0839173",
+   "name": "LAURENCE I BURSHTYN ATTORNEY",
+   "address": "1601 WESTHEIMER RD",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 250,
+   "match": "exact"
+  },
+  {
+   "account": "2319048",
+   "name": "LAW OFFICE OF EVELYN L GORDON",
+   "address": "1601 WESTHEIMER RD",
+   "sic": "8111",
+   "sic_description": "ATTORNEYS, LEGAL SERVICES",
+   "sqft": 150,
+   "match": "exact"
+  },
+  {
+   "account": "2319056",
+   "name": "MISSION RISK CONSULTING GROUP LLC",
+   "address": "1601 WESTHEIMER RD",
+   "sic": "6411A",
+   "sic_description": "INSURANCE 0-999 SQ FT",
+   "sqft": 150,
+   "match": "exact"
+  },
+  {
+   "account": "2318843",
+   "name": "OWLFA LLC",
+   "address": "1601 WESTHEIMER RD",
+   "sic": "8939A",
+   "sic_description": "OFFICE - GENERAL 0-999 SQ FT",
+   "sqft": 400,
+   "match": "exact"
+  }
+ ],
+ "0542170000001": [
+  {
+   "account": "2416751",
+   "name": "BARCELONA MONTROSE",
+   "address": "1731 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 5000,
+   "match": "exact"
+  }
+ ],
+ "0542170000003": [
+  {
+   "account": "0297461",
+   "name": "R M S AUTO CARE",
+   "address": "1759 WESTHEIMER RD",
+   "sic": "7538",
+   "sic_description": "AUTO REPAIR - GENERAL",
+   "sqft": 3000,
+   "match": "exact"
+  }
+ ],
+ "0542180000001": [
+  {
+   "account": "0712820",
+   "name": "HOUSTON ISD LANIER MIDDLE SCHOOL",
+   "address": "2600 WOODHEAD ST",
+   "sic": "9199L",
+   "sic_description": "GOVERNMENT - LOCAL",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "0542190000001": [
+  {
+   "account": "0950445",
+   "name": "THE UPPER HAND LLC",
+   "address": "1905 WESTHEIMER RD",
+   "sic": "7231",
+   "sic_description": "BEAUTY, HAIR STYLING SALON",
+   "sqft": 2000,
+   "match": "approximate"
+  }
+ ],
+ "0542190000004": [
+  {
+   "account": "2050119",
+   "name": "THE PHOENIX ON WESTHEIMER",
+   "address": "1915 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 3600,
+   "match": "exact"
+  }
+ ],
+ "0542300000018": [
+  {
+   "account": "2391616",
+   "name": "JARDIN",
+   "address": "2608 DUNLAVY ST",
+   "sic": "5621",
+   "sic_description": "CLOTHING WOMENS",
+   "sqft": 1250,
+   "match": "exact"
+  }
+ ],
+ "0572880000001": [
+  {
+   "account": "0997344",
+   "name": "LIGHTHOUSE GLASS",
+   "address": "2409 HULDY ST",
+   "sic": "8939E",
+   "sic_description": "BUSINESS IN RESIDENCE",
+   "sqft": 6481,
+   "match": "exact"
+  }
+ ],
+ "0572880000005": [
+  {
+   "account": "2002431",
+   "name": "FAJKUS & CO",
+   "address": "2419 HULDY ST",
+   "sic": "0782",
+   "sic_description": "LAWN & GARDEN SERVICES",
+   "sqft": 1200,
+   "match": "exact"
+  }
+ ],
+ "0572880000011": [
+  {
+   "account": "0384488",
+   "name": "BLUE BAYOU BRASS INC",
+   "address": "2505 HULDY ST",
+   "sic": "5099",
+   "sic_description": "DURABLE GOODS NEC",
+   "sqft": 5000,
+   "match": "exact"
+  }
+ ],
+ "0572880000012": [
+  {
+   "account": "2320775",
+   "name": "GOODWILL INDUSTRIES OF HOUSTON - RIVER OAKS JOB CONNECTION",
+   "address": "2520 BRUN ST",
+   "sic": "6732",
+   "sic_description": "CHARITABLE ORGANIZATIONS EXEMPT ONLY",
+   "sqft": 5000,
+   "match": "approximate"
+  }
+ ],
+ "0640530000006": [
+  {
+   "account": "2342786",
+   "name": "THE BEAD SHOP",
+   "address": "2421 S SHEPHERD DR",
+   "sic": "5944A",
+   "sic_description": "JEWELRY - COSTUME",
+   "sqft": 900,
+   "match": "exact"
+  }
+ ],
+ "1197510010001": [
+  {
+   "account": "2029680",
+   "name": "SHURGARD STORAGE CENTERS INC #08491",
+   "address": "2006 WESTHEIMER RD",
+   "sic": "4225B",
+   "sic_description": "STORAGE - MINI WAREHOUSE",
+   "sqft": 600,
+   "match": "exact"
+  }
+ ],
+ "1211140020001": [
+  {
+   "account": "2419341",
+   "name": "MARIGOLD CLUB",
+   "address": "2531 KUESTER ST",
+   "sic": "5813A",
+   "sic_description": "DRINKING PLACES - BEER/WINE",
+   "sqft": 4737,
+   "match": "exact"
+  }
+ ],
+ "1213690010001": [
+  {
+   "account": "2059074",
+   "name": "BB'S KITCHEN",
+   "address": "515 WESTHEIMER RD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 1836,
+   "match": "exact"
+  }
+ ],
+ "1219610010002": [
+  {
+   "account": "0941751",
+   "name": "HUGOS",
+   "address": "1600 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 4100,
+   "match": "exact"
+  }
+ ],
+ "1234010010001": [
+  {
+   "account": "2159229",
+   "name": "LA FENDEE",
+   "address": "1402 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 1124,
+   "match": "exact"
+  }
+ ],
+ "1245570010001": [
+  {
+   "account": "2234524",
+   "name": "EL TIEMPO CANTINA",
+   "address": "322 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 2000,
+   "match": "exact"
+  }
+ ],
+ "1251490010001": [
+  {
+   "account": "2357685",
+   "name": "THE BAR METHOD",
+   "address": "503 WESTHEIMER RD",
+   "sic": "7999I",
+   "sic_description": "GYMNASTIC SCHOOLS",
+   "sqft": 2818,
+   "match": "exact"
+  }
+ ],
+ "1254860010001": [
+  {
+   "account": "2356068",
+   "name": "CVS/PHARMACY #17802",
+   "address": "2075 WESTHEIMER RD",
+   "sic": "5912A",
+   "sic_description": "PHARMACY",
+   "sqft": 2000,
+   "match": "approximate"
+  },
+  {
+   "account": "2380974",
+   "name": "MEMORIAL HERMANN SPORTS MEDICINE INSTITUTE",
+   "address": "2085 WESTHEIMER RD",
+   "sic": "8093B",
+   "sic_description": "CLINICS - PHYSICAL THERAPY",
+   "sqft": 9009,
+   "match": "approximate"
+  },
+  {
+   "account": "2347540",
+   "name": "TARGET LIQUOR T-3375",
+   "address": "2075 WESTHEIMER RD",
+   "sic": "5922A",
+   "sic_description": "BEER & WINE - INV ONLY",
+   "sqft": 350,
+   "match": "approximate"
+  },
+  {
+   "account": "2347538",
+   "name": "TARGET STORE T-3375",
+   "address": "2075 WESTHEIMER RD",
+   "sic": "5311A",
+   "sic_description": "DISCOUNT DEPARTMENT STORES",
+   "sqft": 63000,
+   "match": "approximate"
+  },
+  {
+   "account": "0961846",
+   "name": "TEAHOUSE TAPIOCA AND TEA",
+   "address": "2089 WESTHEIMER RD",
+   "sic": "5812T",
+   "sic_description": "RESTAURANT - SMOOTHIE / JUICE SHOP",
+   "sqft": 1200,
+   "match": "approximate"
+  }
+ ],
+ "1271220010003": [
+  {
+   "account": "0713221",
+   "name": "KAY O'TOOLE ANTIQUES & ECCENTRICITIES",
+   "address": "1921 WESTHEIMER RD",
+   "sic": "5932A",
+   "sic_description": "ANTIQUE SHOP",
+   "sqft": 2340,
+   "match": "exact"
+  }
+ ],
+ "1297150010001": [
+  {
+   "account": "2425254",
+   "name": "TIMEWISE STORE # 880849",
+   "address": "2525 S SHEPHERD DR",
+   "sic": "5411E",
+   "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "1303440010001": [
+  {
+   "account": "2381220",
+   "name": "THE UPPER HAND SALON: HYPE PARK",
+   "address": "1800 WESTHEIMER RD",
+   "sic": "7231",
+   "sic_description": "BEAUTY, HAIR STYLING SALON",
+   "sqft": 3325,
+   "match": "exact"
+  }
+ ],
+ "1346650010001": [
+  {
+   "account": "2170833",
+   "name": "MCDONALD'S",
+   "address": "1302 WESTHEIMER RD",
+   "sic": "5812C",
+   "sic_description": "RESTAURANT - FAST FOOD CHAINS",
+   "sqft": 3910,
+   "match": "exact"
+  }
+ ],
+ "1356940010001": [
+  {
+   "account": "2318260",
+   "name": "TRAVELER'S TABLE",
+   "address": "520 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 6784,
+   "match": "exact"
+  }
+ ],
+ "1360320010001": [
+  {
+   "account": "2363803",
+   "name": "SOTO HOUSTON",
+   "address": "224 WESTHEIMER RD",
+   "sic": "5812E",
+   "sic_description": "RESTAURANT - THEME",
+   "sqft": 3323,
+   "match": "exact"
+  }
+ ],
+ "1380830010001": [
+  {
+   "account": "2318646",
+   "name": "PETTY CASH",
+   "address": "1643 WESTHEIMER RD",
+   "sic": "5932F",
+   "sic_description": "RESALE SHOP",
+   "sqft": 0,
+   "match": "exact"
+  }
+ ],
+ "1387230020001": [
+  {
+   "account": "2343064",
+   "name": "VOLTA CHARGING LLC",
+   "address": "515 ELGIN ST",
+   "sic": "0005",
+   "sic_description": "M&E &/OR F&F ONLY",
+   "sqft": 0,
+   "match": "exact"
+  },
+  {
+   "account": "2322853",
+   "name": "WHOLE FOODS",
+   "address": "515 ELGIN ST",
+   "sic": "5411",
+   "sic_description": "SUPERMARKET - GROCERY STORE",
+   "sqft": 44682,
+   "match": "exact"
+  }
+ ],
+ "1389570010001": [
+  {
+   "account": "2159110",
+   "name": "BISCUIT HOME",
+   "address": "1614 WESTHEIMER RD",
+   "sic": "5719H",
+   "sic_description": "LINEN & BEDDING",
+   "sqft": 8600,
+   "match": "approximate"
+  },
+  {
+   "account": "2362405",
+   "name": "MARCH RESTAURANT",
+   "address": "1624 WESTHEIMER RD",
+   "sic": "5812F",
+   "sic_description": "RESTAURANT - FINE DINING",
+   "sqft": 1500,
+   "match": "approximate"
+  },
+  {
+   "account": "2318630",
+   "name": "MONTROSE CHEESE & WINE",
+   "address": "1618 WESTHEIMER RD",
+   "sic": "5812F",
+   "sic_description": "RESTAURANT - FINE DINING",
+   "sqft": 2624,
+   "match": "exact"
+  },
+  {
+   "account": "2318635",
+   "name": "ROSIE CANNONBALL",
+   "address": "1620 WESTHEIMER RD",
+   "sic": "5812F",
+   "sic_description": "RESTAURANT - FINE DINING",
+   "sqft": 8760,
+   "match": "approximate"
+  }
+ ],
+ "1400550010001": [
+  {
+   "account": "2311244",
+   "name": "SHAKE SHACK TEXAS LLC - MONTROSE",
+   "address": "1002 WESTHEIMER RD",
+   "sic": "5812C",
+   "sic_description": "RESTAURANT - FAST FOOD CHAINS",
+   "sqft": 3698,
+   "match": "exact"
+  }
+ ],
+ "1411450010001": [
+  {
+   "account": "2414958",
+   "name": "STATE & LIBERTY CLOTHING COMPANY",
+   "address": "888 WESTHEIMER RD",
+   "sic": "5611",
+   "sic_description": "CLOTHING MENS & BOYS",
+   "sqft": 1100,
+   "match": "exact"
+  }
+ ],
+ "1446040010001": [
+  {
+   "account": "2415356",
+   "name": "JENI'S SPLENDID ICE CREAMS LLC",
+   "address": "1719 WESTHEIMER RD",
+   "sic": "5812D",
+   "sic_description": "RESTAURANT - ICE CREAM",
+   "sqft": 3694,
+   "match": "exact"
+  }
+ ]
+}

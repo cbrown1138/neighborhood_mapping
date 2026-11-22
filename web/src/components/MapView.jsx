@@ -25,7 +25,44 @@ const parcelFilter = (visible) => [
   ['in', ['get', 'ranking'], ['literal', RANKINGS.filter((r) => visible[r.key]).map((r) => r.key)]],
 ]
 
-function popupContent(p) {
+const titleCase = (s) => (s || '').toLowerCase().replace(/(^|[\s/&(-])\w/g, (c) => c.toUpperCase())
+
+function businessList(businesses) {
+  const section = document.createElement('div')
+  section.className = 'popup__businesses'
+  const h = document.createElement('h4')
+  h.textContent = businesses.length ? `Businesses (${businesses.length})` : 'Businesses'
+  section.append(h)
+  if (!businesses.length) {
+    const none = document.createElement('p')
+    none.className = 'popup__empty'
+    none.textContent = 'No HCAD business accounts at this parcel.'
+    section.append(none)
+    return section
+  }
+  const ul = document.createElement('ul')
+  for (const b of businesses) {
+    const li = document.createElement('li')
+    const name = document.createElement('span')
+    name.className = 'popup__biz-name'
+    name.textContent = b.name
+    const meta = document.createElement('span')
+    meta.className = 'popup__biz-meta'
+    meta.textContent = [titleCase(b.sic_description), b.address].filter(Boolean).join(' · ')
+    li.append(name, meta)
+    if (b.match === 'approximate') {
+      const note = document.createElement('span')
+      note.className = 'popup__biz-note'
+      note.textContent = 'Matched by nearest address'
+      li.append(note)
+    }
+    ul.append(li)
+  }
+  section.append(ul)
+  return section
+}
+
+function popupContent(p, businesses) {
   const root = document.createElement('div')
   root.className = 'popup'
   const title = document.createElement('strong')
@@ -47,6 +84,7 @@ function popupContent(p) {
     dl.append(dt, dd)
   }
   root.append(dl)
+  root.append(businessList(businesses))
   return root
 }
 
@@ -77,10 +115,16 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
 
     const urls = dataUrls(year)
     let hoveredId = null
-    const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '280px' })
+    const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '320px' })
 
     map.on('load', async () => {
-      const parcels = await fetch(urls.parcels).then((r) => r.json())
+      const [parcels, businesses] = await Promise.all([
+        fetch(urls.parcels).then((r) => r.json()),
+        fetch(urls.businesses).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+      ])
+      for (const f of parcels.features) {
+        f.properties.business_count = businesses[f.properties.id]?.length ?? 0
+      }
       onData?.(parcels)
 
       map.addSource('parcels', { type: 'geojson', data: parcels, promoteId: 'id' })
@@ -143,7 +187,8 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
         hoveredId = null
       })
       map.on('click', 'parcels-fill', (e) => {
-        popup.setLngLat(e.lngLat).setDOMContent(popupContent(e.features[0].properties)).addTo(map)
+        const p = e.features[0].properties
+        popup.setLngLat(e.lngLat).setDOMContent(popupContent(p, businesses[p.id] ?? [])).addTo(map)
       })
     })
 

@@ -34,6 +34,8 @@ export const YEARS = [2024]
 // Built by scripts/build_corridor_parcels.py and copied into web/public/data/.
 export const dataUrls = (year) => ({
   parcels: `/data/westheimer-parcels-${year}.geojson`,
+  // { parcel id: [business, ...] }, built by scripts/build_corridor_businesses.py
+  businesses: `/data/westheimer-businesses-${year}.json`,
   blocks: '/data/westheimer-blocks.geojson',
   corridor: '/data/westheimer-corridor.geojson',
 })
