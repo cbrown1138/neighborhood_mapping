@@ -37,7 +37,7 @@ The map loads four files from `public/data/`. The first three are built by `../s
 | `westheimer-corridor.geojson` | Corridor centerline, one line per segment |
 | `westheimer-businesses-2024.json` | HCAD business accounts keyed by parcel `id`: `name`, `address`, `sic`, `sic_description`, `sqft`, `match` (`exact` or `approximate`). Shown in the parcel popup |
 
-Businesses come from HCAD's business personal property file, which has a site address but no parcel number. They're matched to parcels by exact address, or else by the nearest street number on the same street, hundred block and side of the street (labelled "Matched by nearest address"). Only accounts for businesses operating at the site are kept; vehicle-only, leased-equipment, billboard, cell-site and utility accounts are dropped. Phone numbers, mailing addresses and legal owner names are left out.
+Businesses come from HCAD's business personal property file, which has a site address but no parcel number. They're matched to parcels on house number, street name (ignoring direction, suffix and suite) and ZIP, or else by the nearest house number on the same street, hundred block and side of the street (labelled "Matched by nearest address"). Only accounts for businesses operating at the site are kept; vehicle-only, home-business, leased-equipment, billboard, cell-site and utility accounts are dropped. The map shows trade names only: no legal owner names, phone numbers or mailing addresses. The same script writes fuller research tables to `data/interim/` (git-ignored). See `../docs/business-and-structure-sources.md` for match rates.
 
 To rebuild them from the repo root:
 
