@@ -23,10 +23,10 @@ Is Lower Westheimer better off now than at an earlier point in time, in terms of
 
 Questions the analysis should help answer:
 
-- Is this a street you would want to visit?
+- Is this a street you would want to visit? Which segment?
 - Does it hold cultural value for people who live nearby and for people from other areas?
 - Does it have a distinct identity?
-- Has its character changed since the city study in 2016–2017?
+- Has its character changed over time?
 
 ## Scope
 
@@ -49,7 +49,7 @@ Segment 4 lies in Midtown rather than Montrose, so it also allows a comparison b
 
 ### Time Period
 
-As far back as HCAD data allows, with year-over-year changes. The 2016–2017 city study gives a useful reference point in the middle of that range.
+As far back as HCAD data allows, with year-over-year changes.
 
 ### Classification
 
