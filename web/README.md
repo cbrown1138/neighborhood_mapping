@@ -37,7 +37,7 @@ The map loads four files from `public/data/`. The first three are built by `../s
 | `westheimer-corridor.geojson` | Corridor centerline, one line per segment |
 | `westheimer-businesses-2024.json` | HCAD business accounts keyed by parcel `id`: `name`, `address`, `sic`, `sic_description`, `sqft`, `match` (`exact` or `approximate`). Shown in the parcel popup |
 
-Businesses come from HCAD's business personal property file, which has a site address but no parcel number. They're matched to parcels on house number, street name (ignoring direction, suffix and suite) and ZIP, or else by the nearest house number on the same street, hundred block and side of the street (labelled "Matched by nearest address"). Only accounts for businesses operating at the site are kept; vehicle-only, home-business, leased-equipment, billboard, cell-site and utility accounts are dropped. The map shows trade names only: no legal owner names, phone numbers or mailing addresses. The same script writes fuller research tables to `data/interim/` (git-ignored). See `../docs/business-and-structure-sources.md` for match rates.
+Businesses come from HCAD's business personal property file, which has a site address but no parcel number. They're matched to parcels on house number, street name (ignoring direction, suffix and suite), with a ZIP the street has near the corridor, or else by the nearest house number on the same street, hundred block and side of the street (labelled "Matched by nearest address"). Only accounts for businesses operating at the site are kept; vehicle-only, home-business, leased-equipment, billboard, cell-site and utility accounts are dropped. The map shows trade names only: no legal owner names, phone numbers or mailing addresses. The same script writes fuller research tables to `data/interim/` (git-ignored). See `../docs/business-and-structure-sources.md` for match rates.
 
 To rebuild them from the repo root:
 
@@ -55,10 +55,10 @@ python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 | `basis` | Rule | Score | 2024 parcels |
 | --- | --- | --- | --- |
 | `override` | Listed in `../data/reference/parcel-overrides.csv` (Houston Community College campus) | as listed | 13 |
-| `businesses` | Floor-area-weighted mean of its businesses' rankings from `../data/reference/crosswalk.csv` (by SIC code) and `business-overrides.csv` (Shake Shack +1). A business with no square footage gets the median, 2,000 sq ft | −1 to +1 | 135 |
+| `businesses` | Floor-area-weighted mean of its businesses' rankings from `../data/reference/crosswalk.csv` (by SIC code) and `business-overrides.csv` (Shake Shack +1). A business with no square footage gets the median, 2,000 sq ft | −1 to +1 | 142 |
 | `residential` | HCAD state class A, B, O or Z, no business | 0 | 611 |
-| `gas station` | Convenience-market building plus fuel tanks or service-station paving | −1 | 1 |
-| `building` | Commercial building with no business on file, ranked by HCAD building type in `../data/reference/building-types.csv`, weighted by building floor area | −1 to +1 | 50 |
+| `gas station` | Convenience-market building plus fuel tanks or service-station paving | −1 | 0 (1756 Westheimer now has its gas station business on file) |
+| `building` | Commercial building with no business on file, ranked by HCAD building type in `../data/reference/building-types.csv`, weighted by building floor area | −1 to +1 | 44 |
 | `parking` | No building, paving covers at least half the land | −1 | 35 |
 | `public strip` | No building, owned by the City of Houston or Harris County | 0 | 35 |
 | `vacant` | Any other land with no building | −1 | 50 |

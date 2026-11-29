@@ -7,8 +7,10 @@ site address:
   1. Address keys. Parcel site addresses come from real_acct.txt (site_addr_1), falling back to
      the parcel shapefile. Both sides are reduced to house number + street name, dropping
      direction, street suffix and unit ("120 W WESTHEIMER RD STE K" -> "120 WESTHEIMER").
-     Because direction is dropped, the ZIP code must match too (N Shepherd Dr is 77008, the
-     corridor's S Shepherd Dr is 77098/77019).
+     Because direction is dropped, the business's ZIP must be one that the street has near the
+     corridor (N Shepherd Dr is 77008, the corridor's S Shepherd Dr is 77098/77019). The ZIP is
+     not part of the key itself: Westheimer is the 77019/77098 line, and the parcel file and the
+     business file often put the same address in different ZIPs.
   2. Exact: the business key equals a parcel key. When several parcels share a key (condos,
      split lots), the business goes to a commercial (F) parcel if there is one, else the lowest
      account number, and is flagged ambiguous.
@@ -111,14 +113,20 @@ def build(year):
         bbox=bbox, read_geometry=False, columns=["HCAD_NUM", "LocAddr", "zip"],
     ).rename(columns={"HCAD_NUM": "id"})
     area["zip5"] = area["zip"].fillna("").str.strip().str[:5]
-    real = read_hcad(tables / "Real_acct_owner/real_acct.txt", usecols=["acct", "site_addr_1", "state_class"])
+    real = read_hcad(tables / "Real_acct_owner/real_acct.txt", usecols=["acct", "site_addr_1", "site_addr_3", "state_class"])
+    real["site_zip5"] = real.pop("site_addr_3").fillna("").str[:5]
     area = area.merge(real, left_on="id", right_on="acct", how="left").drop(columns="acct")
     area["state_class"] = area["state_class"].fillna("")
+    area["site_zip5"] = area["site_zip5"].fillna("")
     area["site"] = area["site_addr_1"].where(area["site_addr_1"].fillna("") != "", area["LocAddr"])
     area = add_keys(area, "site")
     area["in_corridor"] = area["id"].isin(corridor_ids)
     keyed = area[area["num"].notna()].copy()
-    keyed["street"] = keyed["street"] + " " + keyed["zip5"]
+    # ZIPs each street has near the corridor, from both the parcel shapefile and real_acct.txt.
+    street_zips = (
+        pd.concat([keyed[["street", "zip5"]], keyed[["street", "site_zip5"]].rename(columns={"site_zip5": "zip5"})])
+        .query("zip5 != ''").groupby("street")["zip5"].agg(set).to_dict()
+    )
     keyed["key"] = keyed["num"].astype(int).astype(str) + " " + keyed["street"]
 
     # Exact lookup: one parcel per key, preferring commercial (F), then lowest account number.
@@ -131,8 +139,9 @@ def build(year):
     biz = read_hcad(tables / "PP_files/t_business_acct.txt")
     biz = biz[biz["tax_year"] == str(year)]
     biz = add_keys(biz.copy(), "site_addr")
-    biz["street"] = biz["street"] + " " + biz["site_zip"].fillna("").str[:5]
-    biz = biz[biz["street"].isin(by_street)].copy()
+    biz_zip = biz["site_zip"].fillna("").str[:5]
+    near = [z in street_zips.get(st, ()) for st, z in zip(biz["street"], biz_zip)]
+    biz = biz[near].copy()
     print(f"HCAD business accounts on corridor-area streets: {len(biz):,}")
     biz["key"] = biz["num"].astype(int).astype(str) + " " + biz["street"]
 

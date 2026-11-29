@@ -25,6 +25,19 @@
    "ranking": 1
   }
  ],
+ "0180500000006": [
+  {
+   "account": "2149260",
+   "name": "AGORA",
+   "address": "1712 WESTHEIMER RD",
+   "sic": "5812S",
+   "sic_description": "RESTAURANT - GOURMET COFFEE",
+   "sqft": 2500,
+   "match": "exact",
+   "category": "Caf\u00e9 / bakery",
+   "ranking": 1
+  }
+ ],
  "0180500000011": [
   {
    "account": "0434600",
@@ -64,47 +77,14 @@
  ],
  "0291610000004": [
   {
-   "account": "0933926",
-   "name": "A TO Z FOOD MART",
-   "address": "1756 WESTHEIMER RD B",
-   "sic": "5411E",
-   "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
-   "sqft": 1850,
+   "account": "0712775",
+   "name": "B J OLDIES ANTIQUE INC",
+   "address": "1726 WESTHEIMER RD",
+   "sic": "5932A",
+   "sic_description": "ANTIQUE SHOP",
+   "sqft": 400,
    "match": "approximate",
-   "category": "Gas station",
-   "ranking": -1
-  },
-  {
-   "account": "2149260",
-   "name": "AGORA",
-   "address": "1712 WESTHEIMER RD",
-   "sic": "5812S",
-   "sic_description": "RESTAURANT - GOURMET COFFEE",
-   "sqft": 2500,
-   "match": "approximate",
-   "category": "Caf\u00e9 / bakery",
-   "ranking": 1
-  },
-  {
-   "account": "0645909",
-   "name": "BRAVO KEY & LOCK",
-   "address": "1756 WESTHEIMER RD",
-   "sic": "7699D",
-   "sic_description": "LOCKSMITH & KEY",
-   "sqft": 610,
-   "match": "approximate",
-   "category": "Personal service",
-   "ranking": 1
-  },
-  {
-   "account": "2268442",
-   "name": "EAGLE EXPRESS DRY CLEANERS",
-   "address": "1756 WESTHEIMER RD",
-   "sic": "7212",
-   "sic_description": "DRY CLEANER - PICKUP STATION",
-   "sqft": 700,
-   "match": "approximate",
-   "category": "Personal service",
+   "category": "Shop",
    "ranking": 1
   },
   {
@@ -117,17 +97,41 @@
    "match": "approximate",
    "category": "Restaurant",
    "ranking": 1
+  }
+ ],
+ "0291620000004": [
+  {
+   "account": "0933926",
+   "name": "A TO Z FOOD MART",
+   "address": "1756 WESTHEIMER RD B",
+   "sic": "5411E",
+   "sic_description": "CONVEN STORE W/GAS SOLE OWNER (CHAIN)",
+   "sqft": 1850,
+   "match": "exact",
+   "category": "Gas station",
+   "ranking": -1
   },
   {
-   "account": "0268474",
-   "name": "GEOPHYSICAL PURSUIT INC",
-   "address": "1740 WESTHEIMER RD 200",
-   "sic": "8939D",
-   "sic_description": "OFFICE - GENERAL 5000-9999 SQ FT",
-   "sqft": 8000,
-   "match": "approximate",
-   "category": "Office",
-   "ranking": 0
+   "account": "0645909",
+   "name": "BRAVO KEY & LOCK",
+   "address": "1756 WESTHEIMER RD",
+   "sic": "7699D",
+   "sic_description": "LOCKSMITH & KEY",
+   "sqft": 610,
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
+  },
+  {
+   "account": "2268442",
+   "name": "EAGLE EXPRESS DRY CLEANERS",
+   "address": "1756 WESTHEIMER RD",
+   "sic": "7212",
+   "sic_description": "DRY CLEANER - PICKUP STATION",
+   "sqft": 700,
+   "match": "exact",
+   "category": "Personal service",
+   "ranking": 1
   }
  ],
  "0291630000004": [
@@ -154,6 +158,19 @@
    "ranking": 0
   }
  ],
+ "0291640000004": [
+  {
+   "account": "0041317",
+   "name": "SOUTHLAND HARDWARE WESTHEIMER INC",
+   "address": "1822 WESTHEIMER RD",
+   "sic": "5251",
+   "sic_description": "HARDWARE STORES",
+   "sqft": 13790,
+   "match": "exact",
+   "category": "Shop",
+   "ranking": 1
+  }
+ ],
  "0291720070011": [
   {
    "account": "2159520",
@@ -168,17 +185,6 @@
   }
  ],
  "0291720070012": [
-  {
-   "account": "2159202",
-   "name": "HEIRESS BOUTIQUE",
-   "address": "1806 WESTHEIMER RD A",
-   "sic": "5632",
-   "sic_description": "CLOTHING WOMENS ACCESSORY",
-   "sqft": 1100,
-   "match": "approximate",
-   "category": "Shop",
-   "ranking": 1
-  },
   {
    "account": "2324205",
    "name": "IMPERIAL VINTAGE CLOTHING",
@@ -202,50 +208,6 @@
    "ranking": 1
   },
   {
-   "account": "0832990",
-   "name": "PAULIE'S",
-   "address": "1834 WESTHEIMER RD",
-   "sic": "5812G",
-   "sic_description": "RESTAURANT - CAFE/DINER",
-   "sqft": 2750,
-   "match": "approximate",
-   "category": "Restaurant",
-   "ranking": 1
-  },
-  {
-   "account": "0041317",
-   "name": "SOUTHLAND HARDWARE WESTHEIMER INC",
-   "address": "1822 WESTHEIMER RD",
-   "sic": "5251",
-   "sic_description": "HARDWARE STORES",
-   "sqft": 13790,
-   "match": "approximate",
-   "category": "Shop",
-   "ranking": 1
-  },
-  {
-   "account": "2159205",
-   "name": "THE EYE GALLERY",
-   "address": "1806 WESTHEIMER RD B",
-   "sic": "5995",
-   "sic_description": "OPTICAL GOODS",
-   "sqft": 1100,
-   "match": "approximate",
-   "category": "Shop",
-   "ranking": 1
-  },
-  {
-   "account": "2381220",
-   "name": "THE UPPER HAND SALON: HYPE PARK",
-   "address": "1800 WESTHEIMER RD",
-   "sic": "7231",
-   "sic_description": "BEAUTY, HAIR STYLING SALON",
-   "sqft": 3325,
-   "match": "approximate",
-   "category": "Salon / barbershop",
-   "ranking": 1
-  },
-  {
    "account": "2381132",
    "name": "TRUSTED KICKS",
    "address": "1844 WESTHEIMER RD",
@@ -254,6 +216,19 @@
    "sqft": 1200,
    "match": "approximate",
    "category": "Shop",
+   "ranking": 1
+  }
+ ],
+ "0291720080013": [
+  {
+   "account": "0832990",
+   "name": "PAULIE'S",
+   "address": "1834 WESTHEIMER RD",
+   "sic": "5812G",
+   "sic_description": "RESTAURANT - CAFE/DINER",
+   "sqft": 2750,
+   "match": "approximate",
+   "category": "Restaurant",
    "ranking": 1
   },
   {
@@ -295,17 +270,6 @@
   }
  ],
  "0442550000020": [
-  {
-   "account": "2120886",
-   "name": "CONNECTIVITY SOURCE, AKA SPRINT",
-   "address": "2036 WESTHEIMER RD A",
-   "sic": "5999I",
-   "sic_description": "MOBILE PHONES & ACCESSORIES",
-   "sqft": 2400,
-   "match": "approximate",
-   "category": "Shop",
-   "ranking": 1
-  },
   {
    "account": "2159221",
    "name": "GOODWILL RIVER OAKS STORE",
@@ -862,6 +826,19 @@
    "ranking": 1
   }
  ],
+ "1258250010001": [
+  {
+   "account": "0268474",
+   "name": "GEOPHYSICAL PURSUIT INC",
+   "address": "1740 WESTHEIMER RD 200",
+   "sic": "8939D",
+   "sic_description": "OFFICE - GENERAL 5000-9999 SQ FT",
+   "sqft": 8000,
+   "match": "exact",
+   "category": "Office",
+   "ranking": 0
+  }
+ ],
  "1271220010003": [
   {
    "account": "0713221",
@@ -888,18 +865,42 @@
    "ranking": -1
   }
  ],
- "1323900010001": [
+ "1303440010001": [
   {
-   "account": "0712775",
-   "name": "B J OLDIES ANTIQUE INC",
-   "address": "1726 WESTHEIMER RD",
-   "sic": "5932A",
-   "sic_description": "ANTIQUE SHOP",
-   "sqft": 400,
+   "account": "2159202",
+   "name": "HEIRESS BOUTIQUE",
+   "address": "1806 WESTHEIMER RD A",
+   "sic": "5632",
+   "sic_description": "CLOTHING WOMENS ACCESSORY",
+   "sqft": 1100,
    "match": "approximate",
    "category": "Shop",
    "ranking": 1
   },
+  {
+   "account": "2159205",
+   "name": "THE EYE GALLERY",
+   "address": "1806 WESTHEIMER RD B",
+   "sic": "5995",
+   "sic_description": "OPTICAL GOODS",
+   "sqft": 1100,
+   "match": "approximate",
+   "category": "Shop",
+   "ranking": 1
+  },
+  {
+   "account": "2381220",
+   "name": "THE UPPER HAND SALON: HYPE PARK",
+   "address": "1800 WESTHEIMER RD",
+   "sic": "7231",
+   "sic_description": "BEAUTY, HAIR STYLING SALON",
+   "sqft": 3325,
+   "match": "exact",
+   "category": "Salon / barbershop",
+   "ranking": 1
+  }
+ ],
+ "1323900010001": [
   {
    "account": "2284459",
    "name": "COMMON BOND CAFE & BAKERY",
@@ -933,6 +934,19 @@
    "sqft": 3694,
    "match": "exact",
    "category": "Restaurant",
+   "ranking": 1
+  }
+ ],
+ "1471390010001": [
+  {
+   "account": "2120886",
+   "name": "CONNECTIVITY SOURCE, AKA SPRINT",
+   "address": "2036 WESTHEIMER RD A",
+   "sic": "5999I",
+   "sic_description": "MOBILE PHONES & ACCESSORIES",
+   "sqft": 2400,
+   "match": "exact",
+   "category": "Shop",
    "ranking": 1
   }
  ],
