@@ -56,7 +56,7 @@ export default function Legend({ visible, onToggle, counts = {}, year }) {
             <div><small>−1</small><small>0</small><small>+1</small></div>
           </div>
           <p className="legend__note">
-            Parcel score: floor-area-weighted mean of its businesses (+1 positive, 0 neutral, −1 negative). Without a business: homes 0, other buildings by type, parking and vacant land −1.
+            Parcel score: floor-area-weighted mean of its businesses (+1 positive, 0 neutral, −1 negative). Without a business: homes 0, other buildings by type, parking and vacant land −1. Paved lots pull a parcel toward −1 by the share of land they cover.
           </p>
           <p className="legend__note">
             {counts.total ? `${counts.total.toLocaleString()} HCAD parcels, ${year}` : 'Loading parcels…'}

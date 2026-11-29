@@ -166,7 +166,7 @@ The NAICS codes above are examples to confirm, not a finished mapping. The cross
 - **Rules for hard cases**, written down, for example:
   - A convenience store that sells tobacco but isn't a smoke shop
   - A restaurant that has a drive-thru
-  - Vacant land versus a surface parking lot
+  - Vacant land versus a surface parking lot. Current rule: land with no building counts as parking if HCAD paving covers at least half of it. On parcels with businesses or buildings, the score is blended toward −1 by the paved share of the land (HCAD paving extra features), so a large lot in front of a shop counts against it. See `scripts/rank_corridor_parcels.py`. Paving includes drive aisles and loading areas, not only parking spaces.
   - Mixed-use buildings with homes above shops
 - **The multi-tenant rule** for parcels holding more than one establishment (open question in the web map plan)
 

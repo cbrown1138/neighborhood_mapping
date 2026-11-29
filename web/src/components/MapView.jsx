@@ -109,6 +109,11 @@ function popupContent(p, businesses) {
   ]
   const basis = BASIS_LABEL[p.basis]?.(p, businesses)
   if (basis) rows.push(['Basis', basis])
+  if (p.paved_sqft) {
+    const pct = `${Math.round(p.paved_share * 100)}% of the land`
+    rows.push(['Paved', `${p.paved_sqft.toLocaleString()} sq ft (${pct})`])
+  }
+  if (p.use_score != null) rows.push(['Before paving', `${formatScore(p.use_score)}, lowered for paved share`])
   if (p.stacked) rows.push(['Note', 'Stacked parcel (shares a footprint, e.g. condo)'])
   const dl = document.createElement('dl')
   for (const [k, v] of rows) {

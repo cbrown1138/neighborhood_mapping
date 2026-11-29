@@ -19,12 +19,21 @@ Rules, in order (the first that applies sets the parcel's score and `basis`):
   vacant        Any other land with no building: -1.
   (unranked)    No HCAD account record at all.
 
+Paved ground: for parcels graded on businesses or buildings, the score is blended with -1 by the
+share of the land that is paved (HCAD paving extra features, capped at the land area):
+    score = (1 - w*s) * use_score + w*s * (-1),   s = paved_share, w = PAVING_WEIGHT
+so a shop with half its lot paved scores lower than one built out to the sidewalk. Paving is
+treated as car space (parking, drive aisles, loading) without telling them apart. Overrides,
+residential parcels, gas stations and land with no building aren't blended.
+
 ranking = "positive" if score > 0, "negative" if score < 0, "neutral" if score == 0.
 
 Run after build_corridor_parcels.py and build_corridor_businesses.py, from the repo root:
     .venv/bin/python scripts/rank_corridor_parcels.py --year 2024
 It rewrites, in data/processed/ and web/public/data/:
-    westheimer-parcels-<year>.geojson      adds score, ranking, basis, category, state_class
+    westheimer-parcels-<year>.geojson      adds score, ranking, basis, category, state_class,
+                                           paved_sqft, paved_share, and use_score (before the
+                                           paving blend) where the blend applied
     westheimer-businesses-<year>.json      adds category and ranking to each business
 The script stops if a SIC code or building type on the corridor is missing from the reference
 files, so every grade traces back to a written rule.
@@ -47,6 +56,8 @@ RESIDENTIAL_CLASSES = ("A", "B", "O", "Z")
 PUBLIC_OWNERS = ("CITY OF HOUSTON", "COUNTY OF HARRIS", "HARRIS COUNTY")
 PAVING_CODES = ("CPA", "CPC", "CSG")  # asphalt, concrete, stabilized gravel paving
 PARKING_SHARE = 0.5
+PAVING_WEIGHT = 0.5  # how strongly paved share pulls a business or building parcel toward -1
+BLENDED_BASES = ("businesses", "building")
 CONVENIENCE_MARKET = "8419"
 
 
@@ -138,15 +149,30 @@ def build(year):
             return 0, "public strip", "City or county strip"
         return -1, "vacant", "Vacant land"
 
+    land_ar = pd.to_numeric(real["land_ar"], errors="coerce")
+
+    def paved_share(pid):
+        land, paved = land_ar.get(pid), paving.get(pid, 0)
+        return min(paved / land, 1.0) if paved and land and land > 0 else 0.0
+
     tally, bases = Counter(), Counter()
+    blended = []
     for f in parcels["features"]:
         p = f["properties"]
-        for k in ("score", "ranking", "basis", "category"):
+        for k in ("score", "ranking", "basis", "category", "paved_sqft", "paved_share", "use_score"):
             p.pop(k, None)
         p["state_class"] = real["state_class"].get(p["id"], "")
+        if paving.get(p["id"]):
+            p["paved_sqft"] = int(paving[p["id"]])
+            p["paved_share"] = round(paved_share(p["id"]), 3)
         g = grade(p)
         if g:
             score, p["basis"], cat = g
+            s = PAVING_WEIGHT * paved_share(p["id"])
+            if p["basis"] in BLENDED_BASES and s:
+                p["use_score"] = round(score, 3)
+                score = (1 - s) * score - s
+                blended.append(p["use_score"] - score)
             p["score"] = round(score, 3)
             p["ranking"] = "positive" if score > 0 else "negative" if score < 0 else "neutral"
             if cat:
@@ -160,6 +186,11 @@ def build(year):
     print(f"Ranked businesses: {len(ranked)} (median sqft {median_sqft:,} used for "
           f"{sum(1 for b in ranked if not b['sqft'])} with none on file)")
     print(f"Parcels: {dict(tally)}")
+    if blended:
+        print(f"Paving blend: {len(blended)} parcels lowered, median drop "
+              f"{pd.Series(blended).median():.2f}")
+    print(f"Paved land: {int(paving.sum()):,} of {int(land_ar.sum()):,} sq ft "
+          f"({paving.sum() / land_ar.sum():.0%})")
     for (basis, ranking), n in sorted(bases.items()):
         print(f"  {basis:<13} {ranking:<9} {n}")
 
