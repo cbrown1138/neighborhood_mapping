@@ -128,6 +128,62 @@ function popupContent(p, businesses) {
   return root
 }
 
+const FIT_MARGIN = 12
+
+const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
+
+// Pan the map so the open popup sits inside the map and clear of the legend.
+function fitPopup(map, popup, shrunk = false) {
+  const content = popup.getElement()?.querySelector('.maplibregl-popup-content')
+  if (!content) return
+  const bounds = map.getContainer().getBoundingClientRect()
+  const r = content.getBoundingClientRect()
+
+  // Smallest shift that keeps the popup inside the map on one axis.
+  const clamp = (lo, hi, min, max) => {
+    if (hi - lo > max - min || lo < min) return lo - min
+    if (hi > max) return hi - max
+    return 0
+  }
+  const inMap = {
+    dx: clamp(r.left, r.right, bounds.left + FIT_MARGIN, bounds.right - FIT_MARGIN),
+    dy: clamp(r.top, r.bottom, bounds.top + FIT_MARGIN, bounds.bottom - FIT_MARGIN),
+  }
+  let shift = inMap
+
+  const legend = document.querySelector('.legend')?.getBoundingClientRect()
+  const moved = (s) => ({ left: r.left - s.dx, right: r.right - s.dx, top: r.top - s.dy, bottom: r.bottom - s.dy })
+  const fitsInMap = (box) =>
+    box.left >= bounds.left + FIT_MARGIN - 1 &&
+    box.right <= bounds.right - FIT_MARGIN + 1 &&
+    box.top >= bounds.top + FIT_MARGIN - 1 &&
+    box.bottom <= bounds.bottom - FIT_MARGIN + 1
+  if (legend && overlaps(moved(inMap), legend)) {
+    // Try placing the popup right of, below, or above the legend; keep the first that fits.
+    const candidates = [
+      { dx: r.left - (legend.right + FIT_MARGIN), dy: inMap.dy },
+      { dx: inMap.dx, dy: r.top - (legend.bottom + FIT_MARGIN) },
+      { dx: inMap.dx, dy: r.bottom - (legend.top - FIT_MARGIN) },
+    ]
+    const fit = candidates.find((s) => fitsInMap(moved(s)) && !overlaps(moved(s), legend))
+    if (!fit && !shrunk) {
+      // Too tall to sit beside the legend (e.g. on a phone): shrink it to the free space
+      // above or below the legend, then place it again.
+      const room = Math.max(
+        legend.top - bounds.top - 2 * FIT_MARGIN,
+        bounds.bottom - legend.bottom - 2 * FIT_MARGIN,
+      )
+      const body = content.querySelector('.popup')
+      if (body && room >= 200 && r.height > room) {
+        body.style.maxHeight = `${body.clientHeight - (r.height - room)}px`
+        return fitPopup(map, popup, true)
+      }
+    }
+    shift = fit ?? inMap
+  }
+  if (Math.abs(shift.dx) > 0.5 || Math.abs(shift.dy) > 0.5) map.panBy([shift.dx, shift.dy], { duration: 300 })
+}
+
 // Full-screen MapLibre map with the corridor parcels.
 const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
   const containerRef = useRef(null)
@@ -156,6 +212,12 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
     const urls = dataUrls(year)
     let hoveredId = null
     const popup = new maplibregl.Popup({ closeButton: true, maxWidth: '320px' })
+
+    // The popup's height is capped to the map's (see .popup in index.css) so it can always fit.
+    const setMapHeight = () =>
+      map.getContainer().style.setProperty('--map-h', `${map.getContainer().clientHeight}px`)
+    setMapHeight()
+    map.on('resize', setMapHeight)
 
     map.on('load', async () => {
       const [parcels, businesses] = await Promise.all([
@@ -229,6 +291,7 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
       map.on('click', 'parcels-fill', (e) => {
         const p = e.features[0].properties
         popup.setLngLat(e.lngLat).setDOMContent(popupContent(p, businesses[p.id] ?? [])).addTo(map)
+        fitPopup(map, popup)
       })
     })
 

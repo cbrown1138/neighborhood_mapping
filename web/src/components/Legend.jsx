@@ -3,7 +3,8 @@ import { CORRIDOR_COLOR, RANKINGS, UNRANKED_COLOR } from '../config'
 
 // Legend with show/hide toggles. Ranking counts show "—" until parcels are ranked.
 export default function Legend({ visible, onToggle, counts = {}, year }) {
-  const [open, setOpen] = useState(true)
+  // Start collapsed on phones, where the open legend covers most of the map.
+  const [open, setOpen] = useState(() => !window.matchMedia('(max-width: 600px)').matches)
   const hasRanked = RANKINGS.some((r) => counts[r.key] > 0)
 
   return (
