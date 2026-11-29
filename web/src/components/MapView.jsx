@@ -1,6 +1,9 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 import * as maplibregl from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
+// MapLibre finds its web worker as a file next to its own module, which works with the dev server
+// but not in a production build (the bundler doesn't emit it). Import it as an asset instead.
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import {
   BASEMAP_STYLE,
   CORRIDOR_COLOR,
@@ -11,6 +14,8 @@ import {
   UNRANKED_COLOR,
   dataUrls,
 } from '../config'
+
+maplibregl.setWorkerUrl(workerUrl)
 
 const color = Object.fromEntries(RANKINGS.map((r) => [r.key, r.color]))
 const light = Object.fromEntries(RANKINGS.map((r) => [r.key, r.light]))
@@ -284,22 +289,32 @@ const MapView = forwardRef(function MapView({ visible, year, onData, onError }, 
     const data = Promise.all([json(urls.parcels), json(urls.businesses).catch(() => ({}))])
     data.catch(() => onError?.(true))
 
+    // styleGen counts style loads; styleReady is false while a new style is still loading.
+    let styleGen = 0
+    let styleReady = false
     fetch(BASEMAP_STYLE)
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null)
-      .then((style) => style && mapRef.current === map && map.setStyle(style, { diff: false }))
+      .then((style) => {
+        if (!style || mapRef.current !== map) return
+        styleReady = false
+        map.setStyle(style, { diff: false })
+      })
 
     // Runs on every style load (the blank style, then the basemap), adding the data layers to each.
     // Map-level event handlers survive a style change, so they're added only once.
     let handlersAdded = false
     const addData = async () => {
+      const gen = ++styleGen
+      styleReady = true
       let parcels, businesses
       try {
         ;[parcels, businesses] = await data
       } catch {
         return
       }
-      if (mapRef.current !== map || map.getSource('parcels')) return
+      // If the style changed while the data loaded, the next style.load adds the layers instead.
+      if (mapRef.current !== map || gen !== styleGen || !styleReady || map.getSource('parcels')) return
       onError?.(false)
       for (const f of parcels.features) {
         f.properties.business_count = businesses[f.properties.id]?.length ?? 0
