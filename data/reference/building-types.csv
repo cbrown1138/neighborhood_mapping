@@ -1,0 +1,29 @@
+impr_mdl_cd,description,category,ranking,basis,notes
+8303,Automobile Showroom,Auto dealership,-1,README,
+8309,Church,Place of worship,1,README,
+8308,Church w/ Sunday School,Place of worship,1,README,
+8319,Discount Store,Shop,1,user 2026-11-21 (by building type),No business on file
+8337,"Library, Public",Library,1,README,
+8341,Medical Office,Medical,1,user 2026-11-21 (by building type),Same as medical businesses
+8344,Office Building,Office,0,user 2026-11-21 (by building type),Same as office businesses
+8345,Parking Structure,Parking,-1,user 2026-11-21,Garages ranked like surface lots
+8349,Fast Food Restaurant,Drive-thru restaurant (assumed),-1,user 2026-11-21 (by building type),Assumed drive-thru; confirm on Street View
+8350,Restaurant,Restaurant,1,user 2026-11-21 (by building type),No business on file
+8351,Single-Family Residence,Residential,0,README,
+8352,Multiple Res (Low Rise),Residential,0,README,
+8353,Retail Store,Shop,1,user 2026-11-21 (by building type),No business on file
+8384,Barber Shop,Salon / barbershop,1,user 2026-11-21 (by building type),No business on file
+8386,Mini-Warehouse,Storage facility,-1,README,
+8408,Service Station,Gas station,-1,README,
+8410,Automotive Center,Auto shop,-1,README,
+8412,Neighborhood Shopping Ctr,Shop,1,user 2026-11-21 (by building type),No business on file
+8419,Convenience Market,Corner store,1,README,Gas station (-1) instead when the parcel has fuel tanks or service-station paving
+8441,Cocktail Lounge,Bar,1,user 2026-11-21 (by building type),No business on file
+8442,Bar/Tavern,Bar,1,user 2026-11-21 (by building type),No business on file
+8454,"Shell, Industrial",Shell building,0,user 2026-11-21 (by building type),Unfinished interior
+8455,"Auto Dealership, Complete",Auto dealership,-1,README,
+8459,Mixed Retail w/ Resid. Units,Shop,1,user 2026-11-21 (by building type),No business on file
+8460,"Shell, Neigh. Shop. Ctr.",Shell building,0,user 2026-11-21 (by building type),Unfinished interior
+8492,"Shell, Office",Shell building,0,user 2026-11-21 (by building type),Unfinished interior
+8525,"Mini Warehouse, High-Rise",Storage facility,-1,README,
+8577,Parking Level,Parking,-1,user 2026-11-21,Garages ranked like surface lots

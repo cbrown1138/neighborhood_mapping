@@ -23,10 +23,10 @@ Is Lower Westheimer better off now than at an earlier point in time, in terms of
 
 Questions the analysis should help answer:
 
-- Is this a street you would want to visit?
+- Is this a street you would want to visit? Which segment?
 - Does it hold cultural value for people who live nearby and for people from other areas?
 - Does it have a distinct identity?
-- Has its character changed since the city study in 2016–2017?
+- Has its character changed over time?
 
 ## Scope
 
@@ -45,19 +45,21 @@ The city study divides it into four segments, which this project uses as subarea
 
 Segment 4 lies in Midtown rather than Montrose, so it also allows a comparison between the two neighborhoods.
 
-**Which parcels count:** a parcel is in the study area if it touches the right-of-way of Westheimer Road (Shepherd to Bagby) or Elgin Street (Bagby to Main), or has an address on either street in those ranges. That includes corner parcels addressed on a cross street. See [docs/data-requirements.md](docs/data-requirements.md#1-study-area) for details.
+**Which parcels count:** every parcel in each city block that fronts Westheimer Road (Shepherd to Bagby) or Elgin Street (Bagby to Main), not only the parcels that touch the street (decided Nov 21, 2026). A city block is an area enclosed by OpenStreetMap streets; it counts if at least 40 ft of its edge runs along the corridor. So the map also includes homes on side streets behind the storefronts, such as Courtlandt Place. See [docs/data-requirements.md](docs/data-requirements.md#whole-city-blocks-decided-nov-21-2026) for details.
 
 ### Time Period
 
-As far back as HCAD data allows, with year-over-year changes. The 2016–2017 city study gives a useful reference point in the middle of that range.
+As far back as HCAD data allows, with year-over-year changes.
 
 ### Classification
 
 | Category | Examples |
 | --- | --- |
-| **Positive** | Libraries, parks, outdoor markets, cafés, restaurants, bars, bookstores, grocery stores, corner stores (excluding gas stations), independent shops, schools, places of worship, community centers, museums, barbershops and salons, sports facilities, farmers markets |
-| **Neutral** | All residential buildings |
-| **Negative** | Gas stations, predatory businesses (e.g., check cashing), vape and smoke shops, mattress stores, storage facilities, abandoned buildings, surface parking lots, drive-thru restaurants, pawnshops, auto dealerships, auto shops, rent-to-own |
+| **Positive** | Libraries, parks, outdoor markets, cafés, restaurants, bars, bookstores, grocery stores, corner stores (excluding gas stations), independent shops, schools, places of worship, community centers, museums, barbershops and salons, sports facilities, farmers markets; also medical offices and personal services (dry cleaners, tailors, tattoo, massage, locksmiths, vets) |
+| **Neutral** | All residential buildings; offices, trade and wholesale businesses, unfinished commercial shells, and city or county right-of-way strips |
+| **Negative** | Gas stations, predatory businesses (e.g., check cashing), vape and smoke shops, mattress stores, storage facilities, abandoned buildings, surface parking lots and parking garages, vacant land, drive-thru restaurants, pawnshops, auto dealerships, auto shops, rent-to-own, adult stores |
+
+Predatory businesses are only ranked negative once confirmed (for example on the state's payday and title lender license list). HCAD's "finance company" and "collection agency" codes are ranked as offices until then. Fast-food chains are assumed to be drive-thrus; the map labels them "assumed"
 
 ### Out of Scope
 

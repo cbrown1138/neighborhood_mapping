@@ -53,6 +53,15 @@ Two kinds of parcel need extra handling:
 - **Corner parcels** that face the corridor but are addressed on a cross street are included by the first rule. That includes corners at Shepherd and Main themselves.
 - **Parcels set back from the street,** such as behind a front parking lot, need a manual check. Record each manual decision in the crosswalk notes.
 
+### Whole city blocks (decided Nov 21, 2026)
+
+The map includes **every parcel in each city block that fronts the corridor**, not only the parcels that touch it.
+
+- A city block is an area enclosed by OpenStreetMap street centerlines. Alleys, driveways and footpaths don't split a block.
+- A block counts if at least 40 ft of its edge runs along the corridor centerline. Blocks that only touch it at a corner (across Shepherd or Main) are left out.
+- **Superblocks are kept whole.** The block holding Courtlandt Place (segment 3, about 22 acres, 87 parcels in 2024) stays in even though most of its houses face Courtlandt Place, a private street that doesn't cross the block. The same applies to the large block at Shepherd Drive (segment 1, about 17 acres).
+- Built by `scripts/build_corridor_parcels.py`.
+
 ### Output
 
 - A list of HCAD account numbers in the corridor, each tagged with its segment (1 to 4). Every later step filters on this list.
@@ -157,7 +166,7 @@ The NAICS codes above are examples to confirm, not a finished mapping. The cross
 - **Rules for hard cases**, written down, for example:
   - A convenience store that sells tobacco but isn't a smoke shop
   - A restaurant that has a drive-thru
-  - Vacant land versus a surface parking lot
+  - Vacant land versus a surface parking lot. Current rule: land with no building counts as parking if HCAD paving covers at least half of it. On parcels with businesses or buildings, the score is blended toward −1 by the paved share of the land (HCAD paving extra features), so a large lot in front of a shop counts against it. See `scripts/rank_corridor_parcels.py`. Paving includes drive aisles and loading areas, not only parking spaces.
   - Mixed-use buildings with homes above shops
 - **The multi-tenant rule** for parcels holding more than one establishment (open question in the web map plan)
 
