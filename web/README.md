@@ -11,6 +11,10 @@ npm run dev
 
 Then open http://localhost:5173.
 
+## Deploy
+
+Every push to `main` builds this folder and publishes it to GitHub Pages at https://cbrown1138.github.io/neighborhood_mapping/ (see `../.github/workflows/pages.yml`). The workflow can also be run by hand from the repo's Actions tab.
+
 ## Structure
 
 ```
