@@ -31,7 +31,7 @@ Inputs (run scripts/build_corridor_parcels.py first):
     data/raw/hcad/hcad_tables_<year>/PP_files/t_business_acct.txt
 
 Outputs:
-    data/processed/westheimer-businesses-<year>.json  (also copied to web/public/data/)
+    data/processed/westheimer-businesses-<year>.json  (read directly by the web map)
         { parcel id: [business, ...] } for the map popup. Trade names only: no legal owner
         names (often private people), phone numbers or mailing addresses.
     data/interim/corridor-businesses-<year>.csv  (git-ignored)
@@ -46,7 +46,6 @@ Run from the repo root:
 import argparse
 import json
 import re
-import shutil
 from pathlib import Path
 
 import geopandas as gpd
@@ -56,7 +55,6 @@ import pyogrio
 ROOT = Path(__file__).resolve().parents[1]
 PROCESSED = ROOT / "data/processed"
 INTERIM = ROOT / "data/interim"
-WEB_DATA = ROOT / "web/public/data"
 
 MAX_NUMBER_GAP = 50
 
@@ -191,7 +189,6 @@ def build(year):
     }
     path = PROCESSED / f"westheimer-businesses-{year}.json"
     path.write_text(json.dumps(web, indent=1))
-    shutil.copy(path, WEB_DATA / path.name)
     print(f"Wrote {path.relative_to(ROOT)} ({path.stat().st_size / 1e3:.0f} KB)")
 
     # Research tables (git-ignored).

@@ -17,7 +17,6 @@ Run from the repo root:
 
 import argparse
 import json
-import shutil
 from pathlib import Path
 
 import geopandas as gpd
@@ -35,7 +34,6 @@ OSM_FILES = [
 ]
 PARCELS = {2024: ROOT / "data/raw/hcad/hcad_parcels_2024/Parcels.shp"}
 OUT_DIR = ROOT / "data/processed"
-WEB_DATA = ROOT / "web/public/data"
 
 CRS_FT = 2278  # NAD83 / Texas South Central (US feet), HCAD's native projection
 MIN_FRONTAGE_FT = 40  # block edge that must run along the corridor centerline
@@ -155,7 +153,6 @@ def build(year):
     seg_gdf = gpd.GeoDataFrame(seg_lines, crs=CRS_FT)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    WEB_DATA.mkdir(parents=True, exist_ok=True)
     files = {
         f"westheimer-parcels-{year}.geojson": out,
         "westheimer-corridor.geojson": seg_gdf,
@@ -165,7 +162,6 @@ def build(year):
     for name, gdf in files.items():
         path = OUT_DIR / name
         gdf.to_crs(4326).to_file(path, driver="GeoJSON", COORDINATE_PRECISION=6)
-        shutil.copy(path, WEB_DATA / name)
         print(f"Wrote {path.relative_to(ROOT)} ({path.stat().st_size / 1e6:.2f} MB)")
 
 

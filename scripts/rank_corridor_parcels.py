@@ -30,7 +30,7 @@ ranking = "positive" if score > 0, "negative" if score < 0, "neutral" if score =
 
 Run after build_corridor_parcels.py and build_corridor_businesses.py, from the repo root:
     .venv/bin/python scripts/rank_corridor_parcels.py --year 2024
-It rewrites, in data/processed/ and web/public/data/:
+It rewrites, in data/processed/ (which the web map reads directly):
     westheimer-parcels-<year>.geojson      adds score, ranking, basis, category, state_class,
                                            paved_sqft, paved_share, and use_score (before the
                                            paving blend) where the blend applied
@@ -41,7 +41,6 @@ files, so every grade traces back to a written rule.
 
 import argparse
 import json
-import shutil
 from collections import Counter
 from pathlib import Path
 
@@ -49,7 +48,6 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 PROCESSED = ROOT / "data/processed"
-WEB_DATA = ROOT / "web/public/data"
 REFERENCE = ROOT / "data/reference"
 
 RESIDENTIAL_CLASSES = ("A", "B", "O", "Z")
@@ -196,7 +194,6 @@ def build(year):
 
     for path, data in [(parcels_path, parcels), (biz_path, businesses)]:
         path.write_text(json.dumps(data, indent=1 if path.suffix == ".json" else None))
-        shutil.copy(path, WEB_DATA / path.name)
         print(f"Wrote {path.relative_to(ROOT)}")
 
 
