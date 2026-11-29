@@ -1,5 +1,7 @@
 # Analyzing an Urban Main Street
 
+**Live map:** https://cbrown1138.github.io/neighborhood_mapping/ (rebuilt from `main` on every push by [.github/workflows/pages.yml](.github/workflows/pages.yml))
+
 Map the establishments and amenities along the Lower Westheimer corridor (Westheimer Road and Elgin Street) in Houston, TX, on a scale from positive to negative, based on how well they promote community and social interaction.
 
 These elements are key to thriving, walkable, connected streets. They give a place its culture and character, turning it into somewhere to gather and a destination, rather than a road people only drive through. The City of Houston calls Lower Westheimer an urban "main street", and this project tests how well the businesses and places along it live up to that.
