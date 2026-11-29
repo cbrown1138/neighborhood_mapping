@@ -1,8 +1,12 @@
 import { useState } from 'react'
 import { CORRIDOR_COLOR, RANKINGS, UNRANKED_COLOR } from '../config'
 
-// Legend with show/hide toggles. Ranking counts show "—" until parcels are ranked.
-export default function Legend({ visible, onToggle, counts = {}, year }) {
+const [POS, NEU, NEG] = RANKINGS
+// Matches the map: a hard step at 0, then light to full color out to ±1.
+const SCALE = `linear-gradient(to right, ${NEG.color}, ${NEG.light} 49.5%, ${NEU.color} 49.5% 50.5%, ${POS.light} 50.5%, ${POS.color})`
+
+// Legend with show/hide toggles. Ranking counts show "—" until parcels load.
+export default function Legend({ visible, onToggle, counts = {}, year, error }) {
   // Start collapsed on phones, where the open legend covers most of the map.
   const [open, setOpen] = useState(() => !window.matchMedia('(max-width: 600px)').matches)
   const hasRanked = RANKINGS.some((r) => counts[r.key] > 0)
@@ -53,18 +57,19 @@ export default function Legend({ visible, onToggle, counts = {}, year }) {
             </li>
           </ul>
           <div className="legend__scale" aria-hidden="true">
-            <span style={{ background: `linear-gradient(to right, ${RANKINGS[2].color}, ${RANKINGS[1].color}, ${RANKINGS[0].color})` }} />
+            <span style={{ background: SCALE }} />
             <div><small>−1</small><small>0</small><small>+1</small></div>
           </div>
           <p className="legend__note">
             Parcel score: floor-area-weighted mean of its businesses (+1 positive, 0 neutral, −1 negative). Without a business: homes 0, other buildings by type, parking and vacant land −1. Paved lots pull a parcel toward −1 by the share of land they cover.
           </p>
-          <p className="legend__note">
-            {counts.total ? `${counts.total.toLocaleString()} HCAD parcels, ${year}` : 'Loading parcels…'}
+          <p className={`legend__note ${error ? 'legend__note--error' : ''}`} role={error ? 'alert' : undefined}>
+            {error
+              ? "Couldn't load the parcel data. Try reloading the page."
+              : counts.total
+                ? `${counts.total.toLocaleString()} HCAD parcels, ${year}. Counts include ${counts.stacked.toLocaleString()} condo and other stacked parcels that share an outline.`
+                : 'Loading parcels…'}
           </p>
-
-          <div className="placeholder-box">Summary stats (coming later)</div>
-          <div className="placeholder-box">Address search (coming later)</div>
         </>
       )}
     </aside>

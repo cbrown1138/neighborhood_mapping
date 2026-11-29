@@ -10,6 +10,7 @@ export default function App() {
   const [aboutOpen, setAboutOpen] = useState(false)
   const [year, setYear] = useState(YEARS[YEARS.length - 1])
   const [counts, setCounts] = useState({})
+  const [error, setError] = useState(false)
   const [visible, setVisible] = useState(
     Object.fromEntries(RANKINGS.map((r) => [r.key, true])),
   )
@@ -17,10 +18,11 @@ export default function App() {
   const toggleRanking = (key) => setVisible((v) => ({ ...v, [key]: !v[key] }))
 
   const handleData = useCallback((fc) => {
-    const c = { total: fc.features.length, unranked: 0 }
+    const c = { total: fc.features.length, unranked: 0, stacked: 0 }
     for (const r of RANKINGS) c[r.key] = 0
     for (const f of fc.features) {
       const r = f.properties.ranking
+      if (f.properties.stacked) c.stacked += 1
       if (r in c) c[r] += 1
       else c.unranked += 1
     }
@@ -36,8 +38,8 @@ export default function App() {
         onReset={() => mapRef.current?.resetView()}
       />
       <main className="map-area">
-        <MapView ref={mapRef} visible={visible} year={year} onData={handleData} />
-        <Legend visible={visible} onToggle={toggleRanking} counts={counts} year={year} />
+        <MapView ref={mapRef} visible={visible} year={year} onData={handleData} onError={setError} />
+        <Legend visible={visible} onToggle={toggleRanking} counts={counts} year={year} error={error} />
       </main>
       {aboutOpen && <AboutPanel onClose={() => setAboutOpen(false)} />}
     </div>

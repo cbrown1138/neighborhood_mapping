@@ -252,7 +252,7 @@
    "sic_description": "RESTAURANT - FAST FOOD CHAINS",
    "sqft": 3591,
    "match": "exact",
-   "category": "Drive-thru restaurant",
+   "category": "Drive-thru restaurant (assumed)",
    "ranking": -1
   }
  ],
@@ -1821,7 +1821,7 @@
    "sic_description": "RESTAURANT - FAST FOOD CHAINS",
    "sqft": 3910,
    "match": "exact",
-   "category": "Drive-thru restaurant",
+   "category": "Drive-thru restaurant (assumed)",
    "ranking": -1
   }
  ],
@@ -2403,8 +2403,8 @@
    "sic_description": "COLLECTION AGENCIES 0-9999 SQ FT",
    "sqft": 500,
    "match": "exact",
-   "category": "Predatory finance",
-   "ranking": -1
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2319265",
@@ -2571,8 +2571,8 @@
    "sic_description": "FINANCE CO 0-9999 SQ FT",
    "sqft": 2000,
    "match": "exact",
-   "category": "Predatory finance",
-   "ranking": -1
+   "category": "Office",
+   "ranking": 0
   },
   {
    "account": "2249145",

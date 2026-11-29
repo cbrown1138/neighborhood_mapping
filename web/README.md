@@ -1,6 +1,6 @@
 # Neighborhood Mapping: Web App
 
-React + Vite wireframe for the Montrose map, using [MapLibre GL JS](https://maplibre.org/) and the OpenFreeMap Positron basemap. No data is loaded yet.
+React + Vite map of the Lower Westheimer corridor, using [MapLibre GL JS](https://maplibre.org/) and the OpenFreeMap Positron basemap. If the basemap can't load, the parcels draw on a plain background.
 
 ## Run
 
@@ -15,14 +15,14 @@ Then open http://localhost:5173.
 
 ```
 src/
-├── config.js              # Map center, basemap, ranking colors, data file paths
+├── config.js              # Map view, basemap, ranking colors, data file paths
 ├── App.jsx                # Page layout and shared state (filter toggles, About panel)
 ├── index.css              # All styles
 └── components/
-    ├── Header.jsx         # Title, year selector (placeholder), Reset view, About
-    ├── MapView.jsx        # MapLibre map; add parcel and boundary layers here
+    ├── Header.jsx         # Title, year selector (shown once there are two years), Reset view, About
+    ├── MapView.jsx        # MapLibre map, parcel and boundary layers, parcel popup
     ├── Legend.jsx         # Ranking toggles and counts (counts show "—" until data loads)
-    └── AboutPanel.jsx     # About dialog with placeholder sections
+    └── AboutPanel.jsx     # About dialog: study area, scoring, sources, limitations
 public/data/               # Corridor GeoJSON (see Data below)
 ```
 
@@ -64,8 +64,10 @@ python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 | `vacant` | Any other land with no building | −1 | 50 |
 | (none) | No HCAD account record | unranked | 3 |
 
-The map colors parcels on a scale from orange (−1) through gray (0) to blue (+1), and the popup shows the basis.
+The map colors parcels on a scale from orange (−1) through gray (exactly 0) to blue (+1). Any score other than 0 starts at a light tint of its side, so a parcel's color always matches the legend toggle that filters it. The popup shows the basis, and lists every parcel under the click when several share an outline (condos).
+
+The site is built with relative paths (`base: './'` in `vite.config.js`), so `npm run build` output in `dist/` works from any folder.
 
 When a SIC code or building type the rules need isn't in the reference files (another year, a wider area), the script stops and lists the codes to add.
 
-Parcels have no `ranking` yet and draw in light gray. Once a `ranking` field (`positive`, `negative` or `neutral`) is added, they pick up the legend colors and the toggles filter them. To add another year, add it to `PARCELS` in the script and to `YEARS` in `src/config.js`.
+Parcels with no HCAD record have no `ranking` and draw in light gray. To add another year, add it to `PARCELS` in the script and to `YEARS` in `src/config.js`.

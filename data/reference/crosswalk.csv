@@ -27,7 +27,7 @@ sic,sic_description,category,ranking,basis,notes
 5719F,LIGHTING FIXTURES,Shop,1,README (independent shops),
 5719H,LINEN & BEDDING,Shop,1,README (independent shops),
 5812B,RESTAURANT - DELICATESSENS,Restaurant,1,README,
-5812C,RESTAURANT - FAST FOOD CHAINS,Drive-thru restaurant,-1,user 2026-11-21,Assumed drive-thru; Shake Shack overridden to +1 in business-overrides.csv. Confirm on Street View
+5812C,RESTAURANT - FAST FOOD CHAINS,Drive-thru restaurant (assumed),-1,user 2026-11-21,Assumed drive-thru; Shake Shack overridden to +1 in business-overrides.csv. Confirm on Street View
 5812D,RESTAURANT - ICE CREAM,Restaurant,1,README,
 5812E,RESTAURANT - THEME,Restaurant,1,README,
 5812F,RESTAURANT - FINE DINING,Restaurant,1,README,
@@ -63,7 +63,7 @@ sic,sic_description,category,ranking,basis,notes
 5999D,FRAME & PICTURE SHOPS,Shop,1,README (independent shops),
 5999I,MOBILE PHONES & ACCESSORIES,Shop,1,README (independent shops),
 5999P,MED EQUIP HOME CARE PRODUCT,Shop,1,README (independent shops),Retail medical supply store
-6141,FINANCE CO 0-9999 SQ FT,Predatory finance,-1,user 2026-11-21,HCAD code doesn't say whether it's a payday lender
+6141,FINANCE CO 0-9999 SQ FT,Office,0,user 2026-11-28,HCAD code doesn't say whether it's a payday lender; ranked as an office until confirmed on the OCCC credit access business list
 6411A,INSURANCE 0-999 SQ FT,Office,0,user 2026-11-21,
 6411B,INSURANCE 1000-2499 SQ FT,Office,0,user 2026-11-21,
 6531,REAL ESTATE AGENTS,Office,0,user 2026-11-21,
@@ -79,7 +79,7 @@ sic,sic_description,category,ranking,basis,notes
 7299E,NAIL SALONS,Salon / barbershop,1,README,
 7299H,TATTOO SHOPS,Personal service,1,user 2026-11-21,
 7299J,SKIN CARE / FACIAL SERVICE,Salon / barbershop,1,README,
-7322,COLLECTION AGENCIES 0-9999 SQ FT,Predatory finance,-1,user 2026-11-21,
+7322,COLLECTION AGENCIES 0-9999 SQ FT,Office,0,user 2026-11-28,Office use with no storefront lending; ranked as an office
 7334,PHOTOCOPYING SERVICE,Personal service,1,user 2026-11-21,
 7361,EMPLOYMENT AGENCY 0-9999 SQ FT,Office,0,user 2026-11-21,
 7379,COMPUTER RELATED SERVICES NEC,Office,0,user 2026-11-21,

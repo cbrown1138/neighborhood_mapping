@@ -4,6 +4,7 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import {
   BASEMAP_STYLE,
   CORRIDOR_COLOR,
+  FALLBACK_STYLE,
   INITIAL_VIEW,
   RANKINGS,
   SEGMENTS,
@@ -12,14 +13,27 @@ import {
 } from '../config'
 
 const color = Object.fromEntries(RANKINGS.map((r) => [r.key, r.color]))
+const light = Object.fromEntries(RANKINGS.map((r) => [r.key, r.light]))
 
 // Score runs from -1 (all floor area negative) to +1 (all positive); mixed parcels get a blend.
+// Gray is only for a score of exactly 0: any other score starts at a light tint of its side, so
+// a parcel's color always matches the legend toggle that shows or hides it.
+const EPS = 0.0005
 const rankingColor = [
   'case',
-  ['has', 'score'],
-  ['interpolate', ['linear'], ['get', 'score'], -1, color.negative, 0, color.neutral, 1, color.positive],
-  UNRANKED_COLOR,
+  ['!', ['has', 'score']], UNRANKED_COLOR,
+  ['==', ['get', 'score'], 0], color.neutral,
+  [
+    'interpolate', ['linear'], ['get', 'score'],
+    -1, color.negative, -EPS, light.negative, EPS, light.positive, 1, color.positive,
+  ],
 ]
+
+// Leave room for the open legend on wider screens, so the west end isn't hidden under it.
+const viewPadding = () => {
+  const p = INITIAL_VIEW.padding
+  return window.matchMedia('(max-width: 600px)').matches ? p : { top: p, bottom: p, right: p, left: p + 260 }
+}
 
 const RANK_LABEL = { 1: 'Positive', 0: 'Neutral', '-1': 'Negative' }
 // How the parcel was graded (set by scripts/rank_corridor_parcels.py).
@@ -90,12 +104,8 @@ function businessList(businesses) {
   return section
 }
 
-function popupContent(p, businesses) {
-  const root = document.createElement('div')
-  root.className = 'popup'
-  const title = document.createElement('strong')
-  title.textContent = p.name || p.address || 'No address'
-  root.append(title)
+function parcelDetails(p, businesses, inStack = false) {
+  const frag = document.createDocumentFragment()
   const rows = [
     ['Address', p.address || '—'],
     ['HCAD account', p.id],
@@ -114,7 +124,7 @@ function popupContent(p, businesses) {
     rows.push(['Paved', `${p.paved_sqft.toLocaleString()} sq ft (${pct})`])
   }
   if (p.use_score != null) rows.push(['Before paving', `${formatScore(p.use_score)}, lowered for paved share`])
-  if (p.stacked) rows.push(['Note', 'Stacked parcel (shares a footprint, e.g. condo)'])
+  if (p.stacked && !inStack) rows.push(['Note', 'Stacked parcel (shares a footprint, e.g. condo)'])
   const dl = document.createElement('dl')
   for (const [k, v] of rows) {
     const dt = document.createElement('dt')
@@ -123,8 +133,55 @@ function popupContent(p, businesses) {
     dd.textContent = v
     dl.append(dt, dd)
   }
-  root.append(dl)
-  root.append(businessList(businesses))
+  frag.append(dl, businessList(businesses))
+  return frag
+}
+
+const rankingText = (p) =>
+  p.ranking ? `${p.ranking[0].toUpperCase() + p.ranking.slice(1)} (${formatScore(p.score)})` : 'Not ranked'
+
+// One parcel, or every parcel under the click when several share an outline (condos, stacked
+// accounts). Parcels with no business that match on address and grade (condo units, a campus
+// split into accounts) are summed up in one line; the rest are listed in full.
+function popupContent(parcels, businesses) {
+  const root = document.createElement('div')
+  root.className = 'popup'
+  const title = document.createElement('strong')
+  const first = parcels[0]
+  title.textContent = first.name || first.address || 'No address'
+  root.append(title)
+  if (parcels.length === 1) {
+    root.append(parcelDetails(first, businesses[first.id] ?? []))
+    return root
+  }
+  const intro = document.createElement('p')
+  intro.className = 'popup__stack-note'
+  intro.textContent = `${parcels.length} HCAD parcels share this outline.`
+  root.append(intro)
+
+  const groups = new Map()
+  for (const p of parcels) {
+    const key = businesses[p.id]?.length ? p.id : [p.address, p.basis, p.category, p.score].join('|')
+    groups.set(key, [...(groups.get(key) ?? []), p])
+  }
+  for (const group of groups.values()) {
+    const p = group[0]
+    const section = document.createElement('section')
+    section.className = 'popup__stack-item'
+    const h = document.createElement('h4')
+    h.textContent = p.address || 'No address'
+    section.append(h)
+    if (group.length > 1) {
+      const line = document.createElement('p')
+      line.className = 'popup__stack-homes'
+      const what = p.basis === 'residential' ? 'residential units' : `parcels: ${BASIS_LABEL[p.basis]?.(p, []) ?? p.category ?? ''}`
+      line.textContent = `${group.length} ${what} · ${rankingText(p)}`
+      section.append(line)
+    } else {
+      section.append(parcelDetails(p, businesses[p.id] ?? [], true))
+    }
+    root.append(section)
+  }
   return root
 }
 
@@ -185,7 +242,7 @@ function fitPopup(map, popup, shrunk = false) {
 }
 
 // Full-screen MapLibre map with the corridor parcels.
-const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
+const MapView = forwardRef(function MapView({ visible, year, onData, onError }, ref) {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
   const visibleRef = useRef(visible)
@@ -193,16 +250,19 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
 
   useImperativeHandle(ref, () => ({
     resetView() {
-      mapRef.current?.fitBounds(INITIAL_VIEW.bounds, { padding: INITIAL_VIEW.padding })
+      mapRef.current?.fitBounds(INITIAL_VIEW.bounds, { padding: viewPadding() })
     },
   }))
 
   useEffect(() => {
+    // Start on a blank style and switch to the basemap once its style file loads. If it can't
+    // load, the parcels still draw on the blank style (MapLibre never finishes loading a style
+    // URL that fails, so the data layers would never be added).
     const map = new maplibregl.Map({
       container: containerRef.current,
-      style: BASEMAP_STYLE,
+      style: FALLBACK_STYLE,
       bounds: INITIAL_VIEW.bounds,
-      fitBoundsOptions: { padding: INITIAL_VIEW.padding },
+      fitBoundsOptions: { padding: viewPadding() },
       attributionControl: { compact: true },
     })
     map.addControl(new maplibregl.NavigationControl(), 'top-right')
@@ -219,11 +279,28 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
     setMapHeight()
     map.on('resize', setMapHeight)
 
-    map.on('load', async () => {
-      const [parcels, businesses] = await Promise.all([
-        fetch(urls.parcels).then((r) => r.json()),
-        fetch(urls.businesses).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-      ])
+    // Fetch the data while the basemap loads, not after.
+    const json = (url) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${r.status} ${url}`))))
+    const data = Promise.all([json(urls.parcels), json(urls.businesses).catch(() => ({}))])
+    data.catch(() => onError?.(true))
+
+    fetch(BASEMAP_STYLE)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null)
+      .then((style) => style && mapRef.current === map && map.setStyle(style, { diff: false }))
+
+    // Runs on every style load (the blank style, then the basemap), adding the data layers to each.
+    // Map-level event handlers survive a style change, so they're added only once.
+    let handlersAdded = false
+    const addData = async () => {
+      let parcels, businesses
+      try {
+        ;[parcels, businesses] = await data
+      } catch {
+        return
+      }
+      if (mapRef.current !== map || map.getSource('parcels')) return
+      onError?.(false)
       for (const f of parcels.features) {
         f.properties.business_count = businesses[f.properties.id]?.length ?? 0
       }
@@ -275,6 +352,8 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
         },
       })
 
+      if (handlersAdded) return
+      handlersAdded = true
       map.on('mousemove', 'parcels-fill', (e) => {
         map.getCanvas().style.cursor = 'pointer'
         const id = e.features[0]?.id
@@ -289,18 +368,21 @@ const MapView = forwardRef(function MapView({ visible, year, onData }, ref) {
         hoveredId = null
       })
       map.on('click', 'parcels-fill', (e) => {
-        const p = e.features[0].properties
-        popup.setLngLat(e.lngLat).setDOMContent(popupContent(p, businesses[p.id] ?? [])).addTo(map)
+        // Every parcel under the click, not only the top one; condos stack many on one outline.
+        const seen = new Set()
+        const parcels = e.features.map((f) => f.properties).filter((p) => !seen.has(p.id) && seen.add(p.id))
+        popup.setLngLat(e.lngLat).setDOMContent(popupContent(parcels, businesses)).addTo(map)
         fitPopup(map, popup)
       })
-    })
+    }
+    map.on('style.load', addData)
 
     return () => {
       popup.remove()
       map.remove()
       mapRef.current = null
     }
-  }, [year, onData])
+  }, [year, onData, onError])
 
   // Apply legend toggles.
   useEffect(() => {

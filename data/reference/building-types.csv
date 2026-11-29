@@ -7,7 +7,7 @@ impr_mdl_cd,description,category,ranking,basis,notes
 8341,Medical Office,Medical,1,user 2026-11-21 (by building type),Same as medical businesses
 8344,Office Building,Office,0,user 2026-11-21 (by building type),Same as office businesses
 8345,Parking Structure,Parking,-1,user 2026-11-21,Garages ranked like surface lots
-8349,Fast Food Restaurant,Drive-thru restaurant,-1,user 2026-11-21 (by building type),Assumed drive-thru; confirm on Street View
+8349,Fast Food Restaurant,Drive-thru restaurant (assumed),-1,user 2026-11-21 (by building type),Assumed drive-thru; confirm on Street View
 8350,Restaurant,Restaurant,1,user 2026-11-21 (by building type),No business on file
 8351,Single-Family Residence,Residential,0,README,
 8352,Multiple Res (Low Rise),Residential,0,README,

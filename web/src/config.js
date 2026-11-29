@@ -11,11 +11,12 @@ export const INITIAL_VIEW = {
   padding: 40,
 }
 
-// Ranking colors (color-blind-safe pair, see docs/web-map-plan.md).
+// Ranking colors (color-blind-safe pair, see docs/web-map-plan.md). `light` is the half-strength
+// tint used for scores just above or below 0, so every parcel's color matches its legend toggle.
 export const RANKINGS = [
-  { key: 'positive', label: 'Positive', color: '#2c7bb6' },
+  { key: 'positive', label: 'Positive', color: '#2c7bb6', light: '#658caa' },
   { key: 'neutral', label: 'Neutral', color: '#9e9e9e' },
-  { key: 'negative', label: 'Negative', color: '#e66101' },
+  { key: 'negative', label: 'Negative', color: '#e66101', light: '#c28050' },
 ]
 
 // Parcels that have no ranking yet.
@@ -32,10 +33,19 @@ export const SEGMENTS = {
 export const YEARS = [2024]
 
 // Built by scripts/build_corridor_parcels.py and copied into web/public/data/.
+// Resolved against the page, so the site also works when hosted under a sub-path.
+const dataUrl = (file) => new URL(`${import.meta.env.BASE_URL}data/${file}`, window.location.href).href
 export const dataUrls = (year) => ({
-  parcels: `/data/westheimer-parcels-${year}.geojson`,
+  parcels: dataUrl(`westheimer-parcels-${year}.geojson`),
   // { parcel id: [business, ...] }, built by scripts/build_corridor_businesses.py
-  businesses: `/data/westheimer-businesses-${year}.json`,
-  blocks: '/data/westheimer-blocks.geojson',
-  corridor: '/data/westheimer-corridor.geojson',
+  businesses: dataUrl(`westheimer-businesses-${year}.json`),
+  blocks: dataUrl('westheimer-blocks.geojson'),
+  corridor: dataUrl('westheimer-corridor.geojson'),
 })
+
+// Shown instead of the basemap if its style can't be loaded, so the parcels still draw.
+export const FALLBACK_STYLE = {
+  version: 8,
+  sources: {},
+  layers: [{ id: 'background', type: 'background', paint: { 'background-color': '#f2f3f5' } }],
+}
