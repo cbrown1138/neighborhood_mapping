@@ -32,7 +32,7 @@ export const SEGMENTS = {
 
 export const YEARS = [2024]
 
-// Built by scripts/build_corridor_parcels.py and copied into web/public/data/.
+// Built by the scripts in ../scripts/ into ../data/processed/, which vite.config.js serves at data/.
 // Resolved against the page, so the site also works when hosted under a sub-path.
 const dataUrl = (file) => new URL(`${import.meta.env.BASE_URL}data/${file}`, window.location.href).href
 export const dataUrls = (year) => ({

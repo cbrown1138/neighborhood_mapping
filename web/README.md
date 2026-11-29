@@ -27,12 +27,13 @@ src/
     ├── MapView.jsx        # MapLibre map, parcel and boundary layers, parcel popup
     ├── Legend.jsx         # Ranking toggles and counts (counts show "—" until data loads)
     └── AboutPanel.jsx     # About dialog: study area, scoring, sources, limitations
-public/data/               # Corridor GeoJSON (see Data below)
+public/                    # favicon.svg
+vite.config.js             # Also serves ../data/processed/ at data/ (see Data below)
 ```
 
 ## Data
 
-The map loads four files from `public/data/`. The first three are built by `../scripts/build_corridor_parcels.py` and the businesses file by `../scripts/build_corridor_businesses.py`:
+The map loads four files from `../data/processed/`, the only copy in the repo. A small plugin in `vite.config.js` serves that folder at `data/` in the dev server and copies it into `dist/data/` at build, so a rebuilt file shows up on the next page load with no copy step. The first three files are built by `../scripts/build_corridor_parcels.py` and the businesses file by `../scripts/build_corridor_businesses.py`:
 
 | File | Contents |
 | --- | --- |
